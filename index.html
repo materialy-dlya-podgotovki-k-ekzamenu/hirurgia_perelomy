@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Переломы костей — подготовка к занятию | общая хирургия</title>
+<meta name="description" content="Интерактивный конспект по теме «Переломы» (общая хирургия): 11 вопросов теории со схемами и тренажёр на 128 тестовых вопросов с разбором ответов.">
+<style>/* ============================================================
+   Переломы костей — сайт для подготовки к занятию
+   ============================================================ */
+:root {
+  --navy: #12263f;
+  --blue: #1f4e79;
+  --blue-l: #2f6fa8;
+  --teal: #0f766e;
+  --green: #16a34a;
+  --green-l: #dcfce7;
+  --red: #dc2626;
+  --red-l: #fee2e2;
+  --amber: #b45309;
+  --amber-l: #fef3c7;
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --line: #dbe4ee;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px -12px rgba(15, 23, 42, .18);
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { margin: 0; line-height: 1.25; }
+p { margin: 0 0 .7em; }
+p:last-child { margin-bottom: 0; }
+a { color: var(--blue-l); }
+
+/* ---------- шапка ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: linear-gradient(100deg, #0f2136 0%, #1b3f63 60%, #1f5d73 100%);
+  color: #fff;
+  box-shadow: 0 2px 18px rgba(15, 23, 42, .28);
+}
+.topbar__in {
+  max-width: 1280px; margin: 0 auto; padding: 10px 22px;
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 11px; margin-right: auto; }
+.brand__mark {
+  width: 38px; height: 38px; border-radius: 11px;
+  background: rgba(255, 255, 255, .12);
+  display: grid; place-items: center; font-weight: 800; font-size: 15px;
+  border: 1px solid rgba(255, 255, 255, .22);
+}
+.brand__t { font-weight: 700; font-size: 15.5px; letter-spacing: .2px; }
+.brand__s { font-size: 11.5px; color: #b8cde0; }
+.tabs { display: flex; gap: 6px; background: rgba(255,255,255,.08); padding: 4px; border-radius: 12px; }
+.tab {
+  border: 0; cursor: pointer; font: inherit; font-size: 13.5px; font-weight: 600;
+  padding: 8px 16px; border-radius: 9px; color: #d7e5f1; background: transparent;
+  transition: .18s;
+}
+.tab:hover { color: #fff; background: rgba(255,255,255,.08); }
+.tab.is-active { background: #fff; color: var(--navy); box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+
+.wrap { max-width: 1280px; margin: 0 auto; padding: 22px; }
+.view { display: none; animation: fade .25s ease; }
+.view.is-active { display: block; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+/* ---------- теория: сетка ---------- */
+.theory-grid { display: grid; grid-template-columns: 268px minmax(0, 1fr); gap: 22px; align-items: start; }
+
+.side {
+  position: sticky; top: 82px; max-height: calc(100vh - 104px); overflow: auto;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px; box-shadow: var(--shadow);
+}
+.side__title { font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); margin: 0 0 8px 4px; font-weight: 700; }
+.side__progress { height: 6px; border-radius: 99px; background: #e8eef6; overflow: hidden; margin: 0 4px 12px; }
+.side__progress > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--teal), var(--green)); transition: width .3s; }
+.side nav { display: flex; flex-direction: column; gap: 2px; }
+.side a {
+  display: flex; gap: 9px; align-items: flex-start; text-decoration: none;
+  color: #334155; font-size: 13px; padding: 7px 9px; border-radius: 9px; transition: .15s;
+}
+.side a:hover { background: #eef4fb; color: var(--blue); }
+.side a.is-active { background: #e7f0f9; color: var(--blue); font-weight: 600; }
+.side a .n {
+  flex: 0 0 20px; height: 20px; border-radius: 6px; background: #e8eef6; color: var(--blue);
+  font-size: 11px; font-weight: 700; display: grid; place-items: center; margin-top: 1px;
+}
+.side a.done .n { background: var(--green); color: #fff; }
+.side__tools { display: flex; gap: 8px; margin-top: 12px; }
+
+/* ---------- тема ---------- */
+.topic {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 24px; margin-bottom: 20px; box-shadow: var(--shadow); scroll-margin-top: 84px;
+}
+.topic__head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 14px; flex-wrap: wrap; }
+.topic__num {
+  flex: 0 0 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: linear-gradient(150deg, var(--blue), var(--teal)); color: #fff; font-weight: 800; font-size: 15px;
+}
+.topic h3 { font-size: 19.5px; color: var(--navy); }
+.topic__lead { margin: 4px 0 0; color: var(--muted); font-size: 13.5px; }
+.topic h4, .topic .sub-h { font-size: 14.5px; color: var(--navy); margin: 16px 0 8px; }
+.sub-h { font-size: 13.5px !important; color: var(--blue) !important; text-transform: uppercase; letter-spacing: .05em; }
+
+.card {
+  background: #f7fafd; border: 1px solid #e3ebf4; border-left: 4px solid var(--blue-l);
+  border-radius: 11px; padding: 13px 15px; margin: 12px 0; font-size: 14.5px;
+}
+.card--flat { border-left-color: var(--teal); background: #f4fbf9; border-color: #d6ece7; }
+.bridge {
+  background: #fffdf5; border: 1px dashed #e3cf9b; border-radius: 11px;
+  padding: 11px 14px; font-size: 13.5px; color: #6b4e14; margin: 14px 0 0;
+}
+.muted-sm { color: var(--muted); font-size: 12.8px; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+.mini-card {
+  background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 14px;
+}
+.mini-card h4 { margin: 0 0 8px; font-size: 14px; color: var(--blue); }
+.mini-card--teal { background: #f4fbf9; border-color: #cfe9e2; }
+.mini-card--teal h4 { color: var(--teal); }
+.mini-card--amber { background: #fffcf4; border-color: #f0e0bf; }
+.mini-card--amber h4 { color: var(--amber); }
+.mini-card--red { background: #fff7f7; border-color: #f6d5d5; }
+.mini-card--red h4 { color: var(--red); }
+.mini-card--green { background: #f5fdf7; border-color: #cdead6; }
+.mini-card--green h4 { color: #15803d; }
+.ex { color: var(--muted); font-size: 12.8px; margin: 6px 0 0; }
+ul.tight, ol.tight { margin: 0; padding-left: 20px; }
+ul.tight li, ol.tight li { margin-bottom: 4px; }
+
+.fig { overflow-x: auto; margin: 16px 0; background: #fbfdff; border: 1px solid #e6eef7; border-radius: 12px; padding: 12px; }
+.fig svg { width: 100%; height: auto; display: block; }
+.fig figcaption { text-align: center; font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+
+/* чипсы классификации */
+.chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0 10px; }
+.chip {
+  border: 1px solid var(--line); background: #fff; color: #334155; cursor: pointer;
+  font: inherit; font-size: 12.8px; font-weight: 600; padding: 7px 12px; border-radius: 99px; transition: .15s;
+}
+.chip:hover { border-color: var(--blue-l); color: var(--blue); }
+.chip.is-active { background: var(--blue); border-color: var(--blue); color: #fff; }
+.chip-out {
+  background: #f7fafd; border: 1px solid #e3ebf4; border-radius: 11px;
+  padding: 13px 15px; font-size: 14px; min-height: 64px;
+}
+.chip-out__ph { color: var(--muted); font-size: 13px; margin: 0; }
+
+/* слои мозоли */
+.layer-pick { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 8px; }
+.layer-btn {
+  border: 1px solid #cfe9e2; background: #fff; color: var(--teal); font: inherit; font-size: 12px;
+  font-weight: 600; padding: 5px 10px; border-radius: 8px; cursor: pointer;
+}
+.layer-btn.is-active { background: var(--teal); color: #fff; border-color: var(--teal); }
+.layer-out { font-size: 13px; color: #334155; margin: 0; }
+
+/* таймлайн */
+.timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 10px 0; }
+.tl-item {
+  position: relative; background: #f7fafd; border: 1px solid #e3ebf4; border-radius: 12px;
+  padding: 16px 12px 12px; text-align: center; cursor: default; transition: .18s;
+}
+.tl-item:hover, .tl-item.is-active { border-color: var(--blue-l); box-shadow: 0 6px 18px -10px rgba(31,78,121,.6); transform: translateY(-2px); }
+.tl-dot { display: block; width: 12px; height: 12px; border-radius: 50%; background: var(--blue-l); margin: 0 auto 8px; }
+.tl-label { display: block; font-size: 12.5px; font-weight: 700; color: var(--navy); }
+.tl-when { display: block; font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+.tl-out {
+  background: #eef4fb; border-radius: 10px; padding: 11px 14px; font-size: 13.5px; color: #1e3a56;
+  min-height: 44px;
+}
+
+/* аккордеон */
+.accordion { margin: 14px 0; display: flex; flex-direction: column; gap: 8px; }
+.acc-item { border: 1px solid var(--line); border-radius: 11px; overflow: hidden; background: #fff; }
+.acc-item__head {
+  width: 100%; text-align: left; border: 0; background: #f7fafd; cursor: pointer; font: inherit;
+  font-size: 14px; font-weight: 600; color: var(--navy); padding: 12px 15px;
+  display: flex; justify-content: space-between; gap: 12px;
+}
+.acc-item__head span { color: var(--blue-l); font-size: 17px; line-height: 1; transition: .2s; }
+.acc-item.is-open .acc-item__head { background: #eaf2fa; }
+.acc-item.is-open .acc-item__head span { transform: rotate(45deg); }
+.acc-item__body { display: none; padding: 13px 16px; font-size: 14px; border-top: 1px solid var(--line); }
+.acc-item.is-open .acc-item__body { display: block; animation: fade .2s; }
+
+details.acc { border: 1px solid var(--line); border-radius: 11px; background: #fff; margin: 14px 0; }
+details.acc summary {
+  cursor: pointer; padding: 12px 15px; font-size: 14px; font-weight: 600; color: var(--navy);
+  list-style: none; display: flex; justify-content: space-between; gap: 10px; align-items: center;
+}
+details.acc summary::-webkit-details-marker { display: none; }
+details.acc summary::after { content: "+"; color: var(--blue-l); font-size: 17px; }
+details.acc[open] summary::after { content: "–"; }
+.acc__hint { font-size: 11.5px; color: var(--muted); font-weight: 400; }
+.acc__body { padding: 0 16px 14px; font-size: 14px; }
+
+/* флип-карточки */
+.flip-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 14px 0; }
+.flip { perspective: 1000px; cursor: pointer; min-height: 186px; }
+.flip__in { position: relative; width: 100%; height: 100%; min-height: 186px; transition: transform .55s; transform-style: preserve-3d; }
+.flip.is-flipped .flip__in { transform: rotateY(180deg); }
+.flip__front, .flip__back {
+  position: absolute; inset: 0; border-radius: 12px; padding: 14px; backface-visibility: hidden;
+  display: flex; flex-direction: column;
+}
+.flip__front { background: linear-gradient(150deg, #f5fdf7, #e6f7ec); border: 1px solid #cdead6; justify-content: center; text-align: center; }
+.flip__front--amber { background: linear-gradient(150deg, #fffdf4, #fdf1da); border-color: #f0e0bf; }
+.flip__front--teal { background: linear-gradient(150deg, #f2fbf9, #dff2ee); border-color: #cfe9e2; }
+.flip__front h4 { font-size: 14.5px; color: var(--navy); }
+.flip__front p { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
+.flip__hint { font-size: 11px; color: #94a3b8; margin-top: 10px; }
+.flip__back {
+  transform: rotateY(180deg); background: #fff; border: 1px solid var(--line);
+  font-size: 12.6px; overflow: auto;
+}
+.flip__back ul { padding-left: 16px; margin: 0 0 6px; }
+.warn { color: #b45309; font-size: 11.8px; margin: 4px 0 0; }
+
+/* калькулятор */
+.calc { border: 1px solid #cfe0f0; border-radius: 13px; background: linear-gradient(160deg, #f4f9ff, #fff); margin: 16px 0; overflow: hidden; }
+.calc__head { padding: 13px 16px 6px; }
+.calc__head h4 { font-size: 14px; color: var(--blue); }
+.calc__head p { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
+.calc__body { padding: 6px 16px 16px; display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+.calc__body label { font-size: 12.5px; color: #334155; display: flex; flex-direction: column; gap: 4px; }
+.calc__body input {
+  font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; width: 130px;
+  background: #fff;
+}
+.calc__body input:focus { outline: 2px solid #bcd7ef; border-color: var(--blue-l); }
+.calc__out { flex: 1 1 220px; display: flex; align-items: center; gap: 12px; padding: 9px 14px; border-radius: 11px; background: #eef4fb; }
+.calc__num { font-size: 22px; font-weight: 800; color: var(--blue); }
+.calc__txt { font-size: 12.8px; color: #334155; }
+
+/* CTA */
+.cta {
+  margin-top: 18px; display: flex; gap: 16px; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; background: linear-gradient(100deg, #0f2136, #1b4a63); color: #fff;
+  border-radius: 13px; padding: 16px 18px;
+}
+.cta h4 { font-size: 14.5px; }
+.cta p { font-size: 12.8px; color: #c3d6e6; margin: 3px 0 0; }
+
+/* ---------- кнопки ---------- */
+.btn {
+  font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; border-radius: 10px;
+  padding: 9px 16px; border: 1px solid var(--line); background: #fff; color: #334155; transition: .15s;
+}
+.btn:hover { border-color: var(--blue-l); color: var(--blue); }
+.btn--primary { background: #fff; color: var(--navy); border-color: #fff; }
+.btn--primary:hover { background: #eaf2fa; color: var(--navy); }
+.btn--solid { background: var(--blue); border-color: var(--blue); color: #fff; }
+.btn--solid:hover { background: #17405f; color: #fff; }
+.btn--ghost { background: transparent; }
+.btn--sm { font-size: 12.3px; padding: 6px 11px; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+
+/* ---------- тренажёр ---------- */
+.trainer-setup { max-width: 900px; margin: 0 auto; }
+.setup-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px; box-shadow: var(--shadow);
+}
+.setup-card h2 { font-size: 21px; color: var(--navy); margin-bottom: 6px; }
+.setup-card > p { color: var(--muted); font-size: 13.5px; }
+.setup-block { margin: 20px 0; }
+.setup-block > h4 { font-size: 11.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 9px; }
+
+.mode-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.mode {
+  text-align: left; cursor: pointer; font: inherit; background: #fff; border: 1.5px solid var(--line);
+  border-radius: 13px; padding: 15px 16px; transition: .16s; position: relative;
+}
+.mode:hover { border-color: var(--blue-l); transform: translateY(-1px); }
+.mode.is-active { border-color: var(--blue); background: #f2f8ff; box-shadow: 0 0 0 3px #e3f0fb; }
+.mode__t { font-size: 15px; font-weight: 700; color: var(--navy); display: flex; align-items: center; gap: 8px; }
+.mode__d { font-size: 12.7px; color: var(--muted); margin-top: 5px; }
+.mode__badge { font-size: 10.5px; font-weight: 700; color: #fff; background: var(--teal); border-radius: 6px; padding: 2px 7px; }
+.mode__badge--blue { background: var(--blue); }
+
+.seg { display: inline-flex; background: #eef4fb; border-radius: 10px; padding: 4px; gap: 4px; flex-wrap: wrap; }
+.seg button {
+  font: inherit; font-size: 12.8px; font-weight: 600; border: 0; background: transparent; color: #3c556e;
+  padding: 7px 13px; border-radius: 8px; cursor: pointer;
+}
+.seg button.is-active { background: #fff; color: var(--blue); box-shadow: 0 1px 4px rgba(15,23,42,.12); }
+
+.setup-actions { display: flex; gap: 10px; align-items: center; margin-top: 22px; flex-wrap: wrap; }
+.hint-sm { font-size: 12.3px; color: var(--muted); }
+
+/* экран вопроса */
+.quiz { max-width: 900px; margin: 0 auto; }
+.quiz__top {
+  display: flex; align-items: center; gap: 14px; margin-bottom: 14px; flex-wrap: wrap;
+}
+.quiz__bar { flex: 1 1 240px; height: 8px; border-radius: 99px; background: #e2eaf3; overflow: hidden; }
+.quiz__bar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--blue-l), var(--teal)); transition: width .3s; }
+.quiz__stat { font-size: 12.6px; color: var(--muted); display: flex; gap: 14px; }
+.quiz__stat b { color: var(--navy); }
+
+.qcard {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 24px; box-shadow: var(--shadow);
+}
+.qmeta { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+.tag { font-size: 11px; font-weight: 700; border-radius: 7px; padding: 3px 8px; background: #eef4fb; color: var(--blue); }
+.tag--teal { background: #e6f5f1; color: var(--teal); }
+.tag--amber { background: #fdf2df; color: var(--amber); }
+.qtext { font-size: 16.5px; font-weight: 600; color: var(--navy); margin: 6px 0 16px; line-height: 1.45; }
+
+.opts { display: flex; flex-direction: column; gap: 10px; }
+.opt {
+  display: flex; gap: 12px; align-items: flex-start; text-align: left; width: 100%;
+  font: inherit; font-size: 14.4px; background: #fff; border: 1.5px solid var(--line);
+  border-radius: 12px; padding: 12px 14px; cursor: pointer; transition: .14s; color: var(--ink);
+}
+.opt:hover:not(:disabled) { border-color: var(--blue-l); background: #f7fbff; }
+.opt:disabled { cursor: default; }
+.opt__k {
+  flex: 0 0 26px; height: 26px; border-radius: 8px; background: #eef4fb; color: var(--blue);
+  display: grid; place-items: center; font-weight: 700; font-size: 13px;
+}
+.opt__t { flex: 1; }
+.opt__mark { font-size: 15px; font-weight: 800; opacity: 0; }
+.opt.is-correct { border-color: var(--green); background: #f0fdf4; }
+.opt.is-correct .opt__k { background: var(--green); color: #fff; }
+.opt.is-correct .opt__mark { opacity: 1; color: var(--green); }
+.opt.is-wrong { border-color: var(--red); background: #fef2f2; }
+.opt.is-wrong .opt__k { background: var(--red); color: #fff; }
+.opt.is-wrong .opt__mark { opacity: 1; color: var(--red); }
+.opt.is-revealed { border-color: var(--green); background: #f0fdf4; }
+
+.fb { margin-top: 16px; border-radius: 12px; padding: 14px 16px; font-size: 13.8px; display: none; animation: fade .2s; }
+.fb.is-shown { display: block; }
+.fb--ok { background: #f0fdf4; border: 1px solid #bbf7d0; }
+.fb--bad { background: #fef2f2; border: 1px solid #fecaca; }
+.fb__title { font-weight: 700; font-size: 14.4px; display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.fb--ok .fb__title { color: #15803d; }
+.fb--bad .fb__title { color: #b91c1c; }
+.fb__row { margin: 7px 0; }
+.fb__row b { color: var(--navy); }
+.fb__why { background: rgba(255,255,255,.7); border-radius: 9px; padding: 10px 12px; margin-top: 8px; border: 1px solid rgba(15,23,42,.06); }
+.fb__why .k { font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; display: block; margin-bottom: 3px; }
+
+.quiz__nav { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; align-items: center; }
+.quiz__nav .spacer { flex: 1; }
+.kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; background: #eef2f7;
+  border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 5px; color: #475569;
+}
+
+/* список вопросов */
+.qlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 6px; margin-top: 10px; }
+.qnum {
+  font: inherit; font-size: 12px; font-weight: 600; padding: 6px 0; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--line); background: #fff; color: #475569;
+}
+.qnum:hover { border-color: var(--blue-l); }
+.qnum.is-cur { outline: 2px solid var(--blue); outline-offset: 1px; }
+.qnum.is-ok { background: #dcfce7; border-color: #a7e8bd; color: #15803d; }
+.qnum.is-bad { background: #fee2e2; border-color: #f3c0c0; color: #b91c1c; }
+
+/* итоги */
+.result { max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); text-align: center; }
+.result__score { font-size: 52px; font-weight: 800; color: var(--navy); line-height: 1; }
+.result__score span { font-size: 22px; color: var(--muted); font-weight: 600; }
+.result__cap { color: var(--muted); font-size: 13.6px; margin-top: 6px; }
+.result__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 22px 0; }
+.result__cell { background: #f7fafd; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.result__cell b { display: block; font-size: 22px; color: var(--navy); }
+.result__cell span { font-size: 12.4px; color: var(--muted); }
+.result__cell--ok b { color: var(--green); }
+.result__cell--bad b { color: var(--red); }
+.result__actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+/* подвал */
+.foot { max-width: 1280px; margin: 10px auto 30px; padding: 0 22px; color: var(--muted); font-size: 12.3px; }
+.foot a { color: var(--blue-l); }
+
+/* адаптив */
+@media (max-width: 1020px) {
+  .theory-grid { grid-template-columns: 1fr; }
+  .side { position: static; max-height: none; }
+  .side nav { display: grid; grid-template-columns: 1fr 1fr; }
+  .grid2, .mode-grid, .result__grid { grid-template-columns: 1fr; }
+  .timeline { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .wrap { padding: 14px; }
+  .topic__head { gap: 10px; }
+  .topic__head > div { flex: 1 1 100%; }
+  [data-done] { margin-left: 0 !important; width: 100%; }
+  .qcard { padding: 16px; }
+  .opt { font-size: 13.6px; padding: 11px 12px; }
+  .calc__body input { width: 100%; }
+  .fig svg { min-width: 520px; }
+  .topic { padding: 16px; }
+  .side nav { grid-template-columns: 1fr; }
+  .qtext { font-size: 15px; }
+  .brand__s { display: none; }
+  .tab { padding: 7px 12px; font-size: 12.5px; }
+}
+@media print {
+  .topbar, .side, .quiz__nav, .cta, .foot { display: none !important; }
+  .theory-grid { grid-template-columns: 1fr; }
+  .topic { break-inside: avoid; box-shadow: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <div class="brand">
+      <div class="brand__mark">ПК</div>
+      <div>
+        <div class="brand__t">Переломы костей</div>
+        <div class="brand__s">общая хирургия · подготовка к занятию</div>
+      </div>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab is-active" data-view="theory" role="tab">Теория</button>
+      <button class="tab" data-view="trainer" role="tab">Тренажёр</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= ТЕОРИЯ ================= -->
+  <section class="view is-active" id="view-theory">
+    <div class="theory-grid">
+      <aside class="side">
+        <p class="side__title">11 вопросов · изучено <span id="sideProgressLabel">0 из 11</span></p>
+        <div class="side__progress" id="sideProgress"><i></i></div>
+        <nav id="sideNav"></nav>
+        <div class="side__tools">
+          <button class="btn btn--sm" id="collapseAll" type="button">Свернуть всё</button>
+          <button class="btn btn--sm" data-goto="trainer" type="button">К тренажёру</button>
+        </div>
+      </aside>
+
+      <div class="content">
+        <section class="topic" id="t1" data-num="01" data-title="Повреждения. Сочетанная и комбинированная травма" data-short="Травма и политравма">
+  <div class="topic__head">
+    <span class="topic__num">01</span>
+    <div>
+      <h3>Повреждения. Сочетанная и комбинированная травма</h3>
+      <p class="topic__lead">Перелом — лишь один из видов повреждения. Сначала договариваемся о терминах.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p><b>Повреждение (травма)</b> — нарушение анатомической целостности или физиологических функций тканей, органов и организма в целом в результате внешнего воздействия: механического, термического, химического, электрического, лучевого, психического.</p>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 300" role="img" aria-label="Схема видов травмы">
+      <defs>
+        <marker id="ar1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/>
+        </marker>
+      </defs>
+      <rect x="270" y="8" width="220" height="42" rx="10" fill="#12263f"/>
+      <text x="380" y="34" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">ПОВРЕЖДЕНИЕ</text>
+      <path d="M380,50 V72 M97,72 H659 M97,72 V96 M283,72 V96 M469,72 V96 M659,72 V96" stroke="#94a3b8" stroke-width="1.6" fill="none" marker-end="url(#ar1)"/>
+      <g font-size="11.5" fill="#0f172a">
+        <rect x="8" y="100" width="178" height="64" rx="10" fill="#eef4fb" stroke="#b9cde3"/>
+        <text x="97" y="122" text-anchor="middle" font-weight="700">Изолированное</text>
+        <text x="97" y="139" text-anchor="middle">одно повреждение</text>
+        <text x="97" y="153" text-anchor="middle">в одной области</text>
+
+        <rect x="194" y="100" width="178" height="64" rx="10" fill="#eef4fb" stroke="#b9cde3"/>
+        <text x="283" y="122" text-anchor="middle" font-weight="700">Множественное</text>
+        <text x="283" y="139" text-anchor="middle">несколько однотипных</text>
+        <text x="283" y="153" text-anchor="middle">в одной системе</text>
+
+        <rect x="380" y="100" width="178" height="64" rx="10" fill="#e8f5f2" stroke="#8ecfc4"/>
+        <text x="469" y="122" text-anchor="middle" font-weight="700">Сочетанное</text>
+        <text x="469" y="139" text-anchor="middle">2+ области / системы</text>
+        <text x="469" y="153" text-anchor="middle">один фактор</text>
+
+        <rect x="566" y="100" width="186" height="64" rx="10" fill="#fdf1e7" stroke="#e6c09b"/>
+        <text x="659" y="122" text-anchor="middle" font-weight="700">Комбинированное</text>
+        <text x="659" y="139" text-anchor="middle">разные факторы:</text>
+        <text x="659" y="153" text-anchor="middle">перелом + ожог</text>
+      </g>
+      <rect x="150" y="196" width="460" height="40" rx="10" fill="#fff5e5" stroke="#e0b66b"/>
+      <text x="380" y="221" text-anchor="middle" font-size="12.5" fill="#7c4a03" font-weight="700">ПОЛИТРАВМА — собирательное понятие, синдром взаимного отягощения</text>
+      <path d="M97,164 V178 H380 M659,164 V178 H380" stroke="#e0b66b" stroke-width="1.4" fill="none" stroke-dasharray="4 4"/>
+      <text x="380" y="266" text-anchor="middle" font-size="11.5" fill="#475569">Каждое повреждение утяжеляет остальные → травматическая болезнь, шок, полиорганная недостаточность</text>
+      <text x="380" y="286" text-anchor="middle" font-size="11.5" fill="#475569">Тактика «damage control»: сначала спасение жизни, потом окончательное лечение перелома</text>
+    </svg>
+    <figcaption>Виды повреждений и место политравмы</figcaption>
+  </figure>
+
+  <div class="grid2">
+    <div class="mini-card">
+      <h4>Сочетанная травма</h4>
+      <p>Повреждение <b>двух и более анатомических областей</b> (органов разных систем) <b>одним</b> травмирующим агентом.</p>
+      <p class="ex">ЧМТ + перелом бедра · перелом таза + разрыв мочевого пузыря</p>
+    </div>
+    <div class="mini-card">
+      <h4>Комбинированная травма</h4>
+      <p>Повреждение, вызванное <b>разными по природе</b> поражающими факторами.</p>
+      <p class="ex">Перелом + ожог · перелом + отморожение · перелом + отравление</p>
+    </div>
+  </div>
+
+  <details class="acc">
+    <summary>Почему это важно хирургу <span class="acc__hint">нажмите, чтобы раскрыть</span></summary>
+    <div class="acc__body">
+      <p>При сочетанной и комбинированной травме действует <b>синдром взаимного отягощения</b>: каждое повреждение утяжеляет течение остальных. Развивается <b>травматическая болезнь</b> — шок, кровопотеря, интоксикация, полиорганная недостаточность.</p>
+      <p>Практическое правило: тяжесть состояния определяется не самым «крупным» повреждением, а их суммой; вероятность летального исхода растёт непропорционально числу повреждённых областей.</p>
+    </div>
+  </details>
+</section>
+
+<section class="topic" id="t2" data-num="02" data-title="Перелом: определение и классификация" data-short="Определение и классификация">
+  <div class="topic__head">
+    <span class="topic__num">02</span>
+    <div>
+      <h3>Определение понятия и классификация переломов костей</h3>
+      <p class="topic__lead">Перелом — частный случай повреждения. Классификация строится по нескольким независимым «осям».</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p><b>Перелом</b> — полное или частичное нарушение целостности кости, возникающее при действии внешней силы, превышающей предел её упругости (прочности), либо при патологическом процессе, разрушающем кость изнутри.</p>
+  </div>
+
+  <div class="chips" data-chips>
+    <button class="chip" data-k="origin">Происхождение</button>
+    <button class="chip" data-k="media">Связь с внешней средой</button>
+    <button class="chip" data-k="line">Линия излома</button>
+    <button class="chip" data-k="loc">Локализация</button>
+    <button class="chip" data-k="integrity">Целостность</button>
+    <button class="chip" data-k="frag">Число отломков</button>
+    <button class="chip" data-k="disp">Смещение</button>
+    <button class="chip" data-k="stab">Стабильность</button>
+    <button class="chip" data-k="compl">Осложнения</button>
+  </div>
+  <div class="chip-out" id="chipOut2">
+    <p class="chip-out__ph">Выберите «ось» классификации — покажу содержание.</p>
+  </div>
+  <template id="chipData2">
+    <div data-k="origin"><b>По происхождению:</b> врождённые и приобретённые. Приобретённые — <i>травматические</i> (сила превышает прочность здоровой кости) и <i>патологические</i> (остеопороз, метастаз опухоли, остеомиелит, киста — перелом при обычной нагрузке).</div>
+    <div data-k="media"><b>По связи с внешней средой:</b> закрытые (кожа цела) и открытые (рана сообщается с зоной перелома); отдельный вид — огнестрельные (всегда открытые).</div>
+    <div data-k="line"><b>По линии излома:</b> поперечные, косые, винтообразные (спиральные), продольные, оскольчатые, раздробленные, дырчатые, Т- и У-образные, зубчатые, вколоченные, компрессионные, отрывные.</div>
+    <div data-k="loc"><b>По локализации в трубчатой кости:</b> эпифизарные (внутрисуставные), метафизарные (околосуставные), диафизарные (в/3, с/3, н/3); отдельно — переломы апофизов.</div>
+    <div data-k="integrity"><b>По степени нарушения целостности:</b> полные и неполные (трещина, краевой перелом). У детей — поднадкостничный перелом по типу «зелёной ветки» и эпифизеолиз.</div>
+    <div data-k="frag"><b>По числу отломков:</b> двух-, трёх-, многооскольчатые; переломы единичные и множественные.</div>
+    <div data-k="disp"><b>По наличию смещения:</b> без смещения и со смещением (по оси/угловое, по ширине, по длине, ротационное).</div>
+    <div data-k="stab"><b>По стабильности:</b> стабильные (удерживаются после репозиции) и нестабильные (косые, винтообразные, оскольчатые — склонны к повторному смещению).</div>
+    <div data-k="compl"><b>По осложнениям:</b> неосложнённые и осложнённые — шок, кровотечение, повреждение сосудов и нервов, внутренних органов, жировая эмболия, инфицирование.</div>
+  </template>
+
+  <div class="grid2">
+    <div class="mini-card mini-card--teal">
+      <h4>Дети</h4>
+      <p>Преобладают <b>эпифизиолизы</b> и <b>поднадкостничные переломы</b>: надкостница цела, смещение минимально — перелом легко просмотреть. Оскольчатые диафизарные переломы редки.</p>
+    </div>
+    <div class="mini-card mini-card--amber">
+      <h4>Пожилые</h4>
+      <p>На первом плане <b>остеопоротические</b> переломы: шейка бедра, лучевая кость в типичном месте, тела позвонков. Механизм — часто «бытовой», малый по силе.</p>
+    </div>
+  </div>
+
+  <p class="bridge">Классификация вводит три практических понятия — <b>уровень</b> перелома, <b>линия</b> излома и <b>смещение</b> отломков; от них зависит и диагноз, и тактика репозиции.</p>
+</section>
+
+<section class="topic" id="t3" data-num="03" data-title="Уровни, линии, смещение. Правило Гориневской" data-short="Смещения и правило Гориневской">
+  <div class="topic__head">
+    <span class="topic__num">03</span>
+    <div>
+      <h3>Уровни, линии перелома, смещение отломков. Правило Гориневской</h3>
+      <p class="topic__lead">Расшифровка классификации: где сломано, как идёт плоскость излома и куда ушли отломки.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p><b>Уровни в длинной трубчатой кости:</b> эпифиз (внутрисуставной перелом), метафиз (околосуставной, часто вколоченный), диафиз (в/3, с/3, н/3), апофиз (отрывной перелом).</p>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 210" role="img" aria-label="Линии излома и механизм травмы">
+      <g stroke="#1f4e79" stroke-width="7" stroke-linecap="round" fill="none">
+        <path d="M40,40 V150"/><path d="M160,40 V150"/><path d="M280,40 V150"/>
+        <path d="M400,40 V150"/><path d="M520,40 V150"/><path d="M640,40 V150"/>
+      </g>
+      <g stroke="#dc2626" stroke-width="3.4" fill="none" stroke-linecap="round">
+        <path d="M22,92 H58"/>
+        <path d="M138,78 L182,104"/>
+        <path d="M266,66 C282,80 262,96 280,110 C296,122 272,126 286,140"/>
+        <path d="M382,80 L396,96 L388,104 M396,96 L410,82 M388,104 L402,116"/>
+        <path d="M496,80 L512,96 L496,112" stroke-dasharray="3 3"/><path d="M524,84 L542,84" /><circle cx="536" cy="76" r="7" fill="#dc2626" opacity=".25"/>
+        <path d="M622,80 H658 M622,96 H658"/>
+      </g>
+      <g font-size="11" fill="#0f172a" text-anchor="middle" font-weight="600">
+        <text x="40" y="176">Поперечный</text><text x="40" y="192" fill="#64748b" font-weight="400">перегиб</text>
+        <text x="160" y="176">Косой</text><text x="160" y="192" fill="#64748b" font-weight="400">сдвиг</text>
+        <text x="280" y="176">Винтообразный</text><text x="280" y="192" fill="#64748b" font-weight="400">ротация</text>
+        <text x="400" y="176">Оскольчатый</text><text x="400" y="192" fill="#64748b" font-weight="400">высокая энергия</text>
+        <text x="520" y="176">Отрывной</text><text x="520" y="192" fill="#64748b" font-weight="400">тяга мышц</text>
+        <text x="640" y="176">Вколоченный</text><text x="640" y="192" fill="#64748b" font-weight="400">осевая нагрузка</text>
+      </g>
+      <rect x="16" y="8" width="120" height="20" rx="6" fill="#eef4fb"/>
+      <text x="76" y="22" font-size="10.5" fill="#1f4e79" text-anchor="middle" font-weight="700">линия излома ← механизм</text>
+    </svg>
+    <figcaption>Форма излома зависит от механизма травмы</figcaption>
+  </figure>
+
+  <div class="grid2">
+    <div class="mini-card">
+      <h4>Виды смещения</h4>
+      <ul class="tight">
+        <li><b>по оси (угловое)</b> — под углом между осями отломков;</li>
+        <li><b>по ширине</b> — отломки стоят рядом (захождение, расхождение);</li>
+        <li><b>по длине</b> — с укорочением или удлинением сегмента;</li>
+        <li><b>ротационное</b> — дистальный отломок повёрнут вокруг оси;</li>
+        <li>практически всегда — <b>комбинированное</b>.</li>
+      </ul>
+    </div>
+    <div class="mini-card mini-card--amber">
+      <h4>Первичное и вторичное</h4>
+      <p><b>Первичное</b> — в момент травмы, непосредственно от действия травмирующей силы.</p>
+      <p><b>Вторичное</b> — позже: тяга мышц, неаккуратное перекладывание, транспортировка без иммобилизации, плохая фиксация.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 260" role="img" aria-label="Правило Гориневской">
+      <defs>
+        <marker id="arG" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+          <path d="M0,0 L9,4.5 L0,9 z" fill="#16a34a"/>
+        </marker>
+        <marker id="arO" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+          <path d="M0,0 L9,4.5 L0,9 z" fill="#ea580c"/>
+        </marker>
+      </defs>
+      <text x="380" y="18" text-anchor="middle" font-size="12.5" font-weight="700" fill="#12263f">ПРАВИЛО ГОРИНЕВСКОЙ</text>
+      <text x="380" y="36" text-anchor="middle" font-size="11" fill="#475569">чем выше уровень перелома бедра — тем больше центральный отломок смещается кнаружи</text>
+
+      <!-- бедро -->
+      <path d="M150,54 C126,90 126,170 150,214 L176,214 C196,170 196,90 176,54 C168,46 158,46 150,54 z"
+            fill="#e8eef6" stroke="#1f4e79" stroke-width="2.2"/>
+      <circle cx="163" cy="52" r="7" fill="#c7d7e8" stroke="#1f4e79" stroke-width="1.6"/>
+      <circle cx="163" cy="216" r="7" fill="#c7d7e8" stroke="#1f4e79" stroke-width="1.6"/>
+      <text x="163" y="246" text-anchor="middle" font-size="10" fill="#64748b">бедренная кость</text>
+
+      <!-- уровень в/3 -->
+      <path d="M120,84 L206,84" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+      <path d="M186,80 L230,68" stroke="#16a34a" stroke-width="3" stroke-linecap="round" marker-end="url(#arG)"/>
+      <text x="242" y="62" font-size="11" font-weight="700" fill="#166534">в/3 — смещение максимальное</text>
+      <text x="242" y="78" font-size="10.5" fill="#475569">симптом «галифе»: отведение конечности наибольшее</text>
+
+      <!-- уровень с/3 -->
+      <path d="M132,132 L196,132" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+      <path d="M186,128 L218,118" stroke="#16a34a" stroke-width="3" stroke-linecap="round" marker-end="url(#arG)"/>
+      <text x="242" y="126" font-size="11" font-weight="700" fill="#166534">с/3 — смещение меньше</text>
+
+      <!-- уровень н/3 -->
+      <path d="M140,182 L190,182" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+      <path d="M176,190 L208,208" stroke="#ea580c" stroke-width="3" stroke-linecap="round" marker-end="url(#arO)"/>
+      <text x="242" y="190" font-size="11" font-weight="700" fill="#9a3412">н/3 — дистальный отломок кзади</text>
+      <text x="242" y="206" font-size="10.5" fill="#475569">риск повреждения подколенных сосудов и нервов</text>
+
+      <rect x="242" y="222" width="500" height="22" rx="6" fill="#eef4fb"/>
+      <text x="492" y="237" text-anchor="middle" font-size="10.5" fill="#1f4e79">Практика: конечность укладывают с отведением — чем выше перелом, тем больше угол отведения</text>
+    </svg>
+    <figcaption>Правило Гориневской: связь уровня перелома бедра и направления смещения</figcaption>
+  </figure>
+
+  <details class="acc">
+    <summary>Как измеряют величину смещения <span class="acc__hint">нажмите, чтобы раскрыть</span></summary>
+    <div class="acc__body">
+      <ul class="tight">
+        <li><b>По ширине</b> — в см или в долях диаметра кости по рентгенограмме; допустимо смещение в пределах толщины кортикального слоя.</li>
+        <li><b>По длине</b> — по разнице абсолютной длины конечностей (укорочение/удлинение): бедро — верхушка большого вертела → латеральный надмыщелок; плечо — большой бугорок (акромион) → латеральный надмыщелок; голень — медиальный мыщелок б/берцовой кости → медиальная лодыжка.</li>
+        <li><b>Угловое</b> — в градусах между осями отломков.</li>
+        <li><b>Ротационное</b> — в градусах по положению стопы/кисти относительно противоположной конечности.</li>
+        <li>Всегда оценивают <b>в двух проекциях</b>: невидимое в прямой проекции смещение может быть значительным в боковой.</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<section class="topic" id="t4" data-num="04" data-title="Патологическая анатомия и кровопотеря" data-short="Патологическая анатомия и кровопотеря">
+  <div class="topic__head">
+    <span class="topic__num">04</span>
+    <div>
+      <h3>Патологическая анатомия переломов. Кровопотеря</h3>
+      <p class="topic__lead">Что происходит с тканями в момент травмы и почему перелом — это всегда ещё и кровотечение.</p>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="mini-card">
+      <h4>В момент травмы</h4>
+      <ol class="tight">
+        <li>нарушение целостности кости, некроз её краёв;</li>
+        <li>разрыв надкостницы, размозжение мышц и фасций;</li>
+        <li>повреждение сосудов и нервных стволов;</li>
+        <li>гематома в зоне перелома и в межмышечных пространствах;</li>
+        <li>боль (богатая иннервация надкостницы), отёк, деформация, нарушение функции.</li>
+      </ol>
+    </div>
+    <div class="mini-card mini-card--red">
+      <h4>Почему это важно</h4>
+      <p>Кровотечение в закрытый сегмент <b>не видно глазом</b>. Перелом бедра или таза = <b>скрытое внутреннее кровотечение</b>, поэтому противошоковая инфузия идёт параллельно с иммобилизацией.</p>
+      <p>Грубые манипуляции с сегментом усиливают кровотечение и способствуют <b>жировой эмболии</b>.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 230" role="img" aria-label="Объёмы кровопотери при закрытых переломах">
+      <text x="16" y="16" font-size="12" font-weight="700" fill="#12263f">Примерный объём кровопотери при закрытых переломах, мл</text>
+      <g font-size="11" fill="#0f172a">
+        <text x="16" y="52">Голень</text>
+        <rect x="150" y="38" width="120" height="20" rx="4" fill="#93b7d8"/><text x="278" y="53" font-weight="700">≈ 500</text>
+
+        <text x="16" y="92">Бедро (диафиз)</text>
+        <rect x="150" y="78" width="192" height="20" rx="4" fill="#5b8cb8"/><text x="350" y="93" font-weight="700">700–1000</text>
+
+        <text x="16" y="132">Бедро (оскольчатое)</text>
+        <rect x="150" y="118" width="300" height="20" rx="4" fill="#356b9c"/><text x="458" y="133" font-weight="700">до 1500</text>
+
+        <text x="16" y="172">Таз</text>
+        <rect x="150" y="158" width="400" height="20" rx="4" fill="#c2410c"/><text x="558" y="173" font-weight="700">до 2000</text>
+
+        <text x="16" y="212">Множественная травма</text>
+        <rect x="150" y="198" width="520" height="20" rx="4" fill="#7f1d1d"/><text x="678" y="213" font-weight="700">2000–3000+</text>
+      </g>
+    </svg>
+    <figcaption>Чем массивнее сегмент, тем больше скрытая кровопотеря</figcaption>
+  </figure>
+
+  <p class="bridge">Гематома — не просто кровь: её содержимое станет «строительным материалом» костной мозоли.</p>
+</section>
+
+<section class="topic" id="t5" data-num="05" data-title="Заживление переломов. Костная мозоль" data-short="Заживление и костная мозоль">
+  <div class="topic__head">
+    <span class="topic__num">05</span>
+    <div>
+      <h3>Закономерности заживления. Костная мозоль. Первичное и вторичное заживление</h3>
+      <p class="topic__lead">Гематома и некротические концы отломков — субстрат регенерации. Дальше организм превращает сгусток в кость.</p>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="mini-card">
+      <h4>Источники мозоли</h4>
+      <p><b>Периост</b> (главный), <b>эндост</b> и костный мозг, <b>мезенхимальные элементы гаверсовых каналов</b>, прилежащие <b>мягкие ткани</b>.</p>
+      <p class="ex">Не является источником: хрящевая ткань суставной поверхности.</p>
+    </div>
+    <div class="mini-card mini-card--teal">
+      <h4>4 слоя мозоли</h4>
+      <div class="layer-pick" data-layers>
+        <button class="layer-btn" data-l="peri">Периостальный</button>
+        <button class="layer-btn" data-l="endo">Эндостальный</button>
+        <button class="layer-btn" data-l="inter">Интермедиарный</button>
+        <button class="layer-btn" data-l="para">Параоссальный</button>
+      </div>
+      <p class="layer-out" id="layerOut">Выберите слой, чтобы увидеть его положение.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 250" role="img" aria-label="Слои костной мозоли">
+      <!-- кость -->
+      <rect x="24" y="86" width="300" height="60" rx="10" fill="#eef4fb" stroke="#b9cde3" stroke-dasharray="6 4"/>
+      <rect x="24" y="96" width="300" height="40" rx="7" fill="#dceaf7" stroke="#93b7d8"/>
+      <rect x="24" y="106" width="300" height="20" rx="4" fill="#c7dbee"/>
+      <rect x="150" y="100" width="34" height="32" rx="3" fill="#dc2626" opacity=".8"/>
+      <!-- подписи с выносками -->
+      <g font-size="11" fill="#0f172a">
+        <path d="M200,86 V60 H262" fill="none" stroke="#e6c09b" stroke-width="1.6"/>
+        <text x="268" y="64" font-weight="700" fill="#9a5b1e">Параоссальный</text>
+        <text x="268" y="78" fill="#64748b" font-size="10">в прилежащих мягких тканях</text>
+
+        <path d="M120,96 V126 H262" fill="none" stroke="#8ecfc4" stroke-width="1.6"/>
+        <text x="268" y="122" font-weight="700" fill="#0f766e">Периостальный</text>
+        <text x="268" y="136" fill="#64748b" font-size="10">из надкостницы, самый мощный</text>
+
+        <path d="M60,116 H40 V170 H262" fill="none" stroke="#93b7d8" stroke-width="1.6"/>
+        <text x="268" y="166" font-weight="700" fill="#1f4e79">Эндостальный</text>
+        <text x="268" y="180" fill="#64748b" font-size="10">со стороны костномозгового канала</text>
+
+        <path d="M167,132 V200 H262" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+        <text x="268" y="204" font-weight="700" fill="#991b1b">Интермедиарный</text>
+        <text x="268" y="218" fill="#64748b" font-size="10">между отломками — основа первичного сращения</text>
+      </g>
+      <text x="174" y="40" text-anchor="middle" font-size="10.5" fill="#64748b">кость + зона перелома</text>
+    </svg>
+    <figcaption>Четыре слоя костной мозоли</figcaption>
+  </figure>
+
+  <h4 class="sub-h">Стадии формирования (наведите на этап)</h4>
+  <div class="timeline" data-timeline>
+    <div class="tl-item" data-title="I. Мезенхимальная" data-when="2–3-й день → 10–14 дней" data-what="Организация гематомы, пролиферация клеток, фибрин. Формируется мягкая соединительнотканная мозоль.">
+      <span class="tl-dot"></span><span class="tl-label">I · Мезенхимальная</span><span class="tl-when">10–14 дней</span>
+    </div>
+    <div class="tl-item" data-title="II. Первичная костная мозоль" data-when="2–4–6 недель" data-what="Сгусток замещается хрящевой и остеоидной тканью. Боли стихают, появляется упругая фиксация; на рентгене мозоль ещё не контрастна.">
+      <span class="tl-dot"></span><span class="tl-label">II · Первичная мозоль</span><span class="tl-when">2–6 недель</span>
+    </div>
+    <div class="tl-item" data-title="III. Вторичная (обызвествление)" data-when="3–4-я неделя → 8–12 недель (рентген — к 3–4 мес.)" data-what="Отложение кальция, рентгенологически видимая «муфта» вокруг перелома, восстановление опорности.">
+      <span class="tl-dot"></span><span class="tl-label">III · Вторичная мозоль</span><span class="tl-when">до 8–12 недель</span>
+    </div>
+    <div class="tl-item" data-title="IV. Архитектурная перестройка" data-when="6–12 месяцев и более" data-what="Кость восстанавливает нормальное строение, «лишняя» мозоль рассасывается, костномозговой канал вновь проходим.">
+      <span class="tl-dot"></span><span class="tl-label">IV · Перестройка</span><span class="tl-when">до 1–2 лет</span>
+    </div>
+  </div>
+  <div class="tl-out" id="tlOut">Наведите курсор на этап — появится пояснение.</div>
+
+  <div class="grid2">
+    <div class="mini-card mini-card--green">
+      <h4>Первичное заживление</h4>
+      <p>Точное сопоставление по линии излома + полная неподвижность (стабильный остеосинтез) + сохранная репарация.</p>
+      <p>Идёт через <b>интермедиарную</b> мозоль, без массивной хрящевой «подушки», <b>в более короткие сроки</b>.</p>
+    </div>
+    <div class="mini-card mini-card--amber">
+      <h4>Вторичное заживление</h4>
+      <p>Неполная репозиция и недостаточная иммобилизация.</p>
+      <p>Сначала большая хрящевая и фиброзная мозоль-«мост», затем обызвествление: <b>медленнее</b>, возможны повторные смещения.</p>
+    </div>
+  </div>
+
+  <div class="card card--flat">
+    <p><b>Консолидация</b> — итог заживления: восстановление механической прочности кости, достаточной для нагрузки. Клинически — нет боли и патологической подвижности при нагрузке, восстановлена опорность; рентгенологически — зрелая костная ткань с перестройкой.</p>
+    <p class="muted-sm">Осложнения: замедленная консолидация → ложный сустав (щель + замыкательные пластинки) → неправильное сращение.</p>
+  </div>
+</section>
+
+<section class="topic" id="t6" data-num="06" data-title="План обследования травматического больного" data-short="План обследования">
+  <div class="topic__head">
+    <span class="topic__num">06</span>
+    <div>
+      <h3>План обследования травматического больного</h3>
+      <p class="topic__lead">Сначала исключаем то, что убивает в первые минуты, затем разбираемся с переломом.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 120" role="img" aria-label="Порядок обследования">
+      <g font-size="10.5" text-anchor="middle">
+        <path d="M10,40 H80 L96,60 L80,80 H10 z" fill="#12263f"/><text x="50" y="64" fill="#fff" font-weight="700">Жалобы</text>
+        <path d="M110,40 H180 L196,60 L180,80 H110 z" fill="#1f4e79"/><text x="150" y="58" fill="#fff" font-weight="700">Анамнез</text><text x="150" y="72" fill="#cfe0f0" font-size="9">механизм</text>
+        <path d="M210,40 H280 L296,60 L280,80 H210 z" fill="#0f766e"/><text x="250" y="58" fill="#fff" font-weight="700">Тяжесть</text><text x="250" y="72" fill="#cfeee8" font-size="9">АД, пульс, шок</text>
+        <path d="M310,40 H380 L396,60 L380,80 H310 z" fill="#b45309"/><text x="350" y="58" fill="#fff" font-weight="700">Осмотр</text><text x="350" y="72" fill="#fbe6cc" font-size="9">локальный статус</text>
+        <path d="M410,40 H480 L496,60 L480,80 H410 z" fill="#7c3aed"/><text x="450" y="58" fill="#fff" font-weight="700">Рентген</text><text x="450" y="72" fill="#e2d7fb" font-size="9">2 проекции</text>
+        <path d="M510,40 H580 L596,60 H510 z" fill="#334155"/><text x="550" y="58" fill="#fff" font-weight="700">Доп. методы</text><text x="550" y="76" fill="#cbd5e1" font-size="9">КТ, УЗИ, лаборатория</text>
+      </g>
+      <text x="16" y="110" font-size="10.5" fill="#475569">Правило «второго диагноза»: у пострадавшего с множественной травмой искать все повреждения, а не одно</text>
+    </svg>
+    <figcaption>Логика обследования: от жалоб к инструментальной верификации</figcaption>
+  </figure>
+
+  <div class="accordion" data-acc>
+    <div class="acc-item">
+      <button class="acc-item__head">Жалобы <span>+</span></button>
+      <div class="acc-item__body"><p>Боль (локализация, интенсивность, иррадиация, усиление при движении и осевой нагрузке), невозможность опереться, нарушение функции, чувство деформации, потеря чувствительности, жажда и озноб (кровопотеря), головная боль, тошнота, потеря сознания.</p></div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Анамнез: обстоятельства и механизм повреждения <span>+</span></button>
+      <div class="acc-item__body">
+        <p><b>Обстоятельства:</b> когда, где, чем, был ли пострадавший один, кто и как оказывал помощь.</p>
+        <p><b>Механизм</b> — центральная задача: величина силы, направление удара, положение больного и состояние его в момент травмы (сознание, напряжение мышц), точка приложения силы, высота падения, скорость транспорта, длительность сдавления.</p>
+        <p><b>Механизм предсказывает вид перелома:</b> перегиб → поперечный с угловым смещением; ротация → винтообразный; осевая нагрузка → вколоченный/компрессионный; напряжение мышц → отрывной; прямой удар → оскольчатый.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Оценка тяжести состояния <span>+</span></button>
+      <div class="acc-item__body"><p>Сознание, кожные покровы, дыхание, пульс и АД (шоковый индекс Альговера), аускультация, пальпация живота, диурез. При сочетанной травме — исключить повреждения черепа, груди, живота, таза.</p></div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Местное обследование сегмента <span>+</span></button>
+      <div class="acc-item__body"><p>Осмотр → пальпация → перкуссия с осевой нагрузкой → измерение длины (абсолютной и относительной) и окружности → исследование функции → <b>обязательно</b> пульс и чувствительность дистальнее перелома.</p></div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Инструментальное обследование <span>+</span></button>
+      <div class="acc-item__body"><p>Рентгенография в двух проекциях; при необходимости — КТ (сложные, внутрисуставные, позвоночник, таз), УЗИ, ангиография; лаборатория: ОАК, гемоглобин, группа крови и Rh, ЭКГ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="topic" id="t7" data-num="07" data-title="Местные симптомы перелома" data-short="Симптомы и методика выявления">
+  <div class="topic__head">
+    <span class="topic__num">07</span>
+    <div>
+      <h3>Местные симптомы перелома и их выявление</h3>
+      <p class="topic__lead">Конечная цель местного осмотра — разделить признаки на достоверные и относительные.</p>
+    </div>
+  </div>
+
+  <div class="flip-row" data-flip>
+    <div class="flip" tabindex="0">
+      <div class="flip__in">
+        <div class="flip__front"><h4>Достоверные</h4><p>абсолютные признаки</p><span class="flip__hint">нажмите</span></div>
+        <div class="flip__back">
+          <ul class="tight">
+            <li>патологическая подвижность вне сустава;</li>
+            <li>костная крепитация;</li>
+            <li>деформация с изменением оси;</li>
+            <li>выстояние отломка в рану;</li>
+            <li>укорочение конечности.</li>
+          </ul>
+          <p class="warn">Подвижность и крепитацию специально не вызывают!</p>
+        </div>
+      </div>
+    </div>
+    <div class="flip" tabindex="0">
+      <div class="flip__in">
+        <div class="flip__front flip__front--amber"><h4>Относительные</h4><p>вероятные признаки</p><span class="flip__hint">нажмите</span></div>
+        <div class="flip__back">
+          <ul class="tight">
+            <li>боль, отёк, гематома, кровоподтёк;</li>
+            <li>нарушение функции, вынужденное положение;</li>
+            <li>локальная болезненность;</li>
+            <li>боль при осевой нагрузке;</li>
+            <li>местная гиперемия/гипертермия.</li>
+          </ul>
+          <p class="warn">Позволяют заподозрить перелом → нужен рентген.</p>
+        </div>
+      </div>
+    </div>
+    <div class="flip" tabindex="0">
+      <div class="flip__in">
+        <div class="flip__front flip__front--teal"><h4>Проба с осевой нагрузкой</h4><p>перкуссия кости</p><span class="flip__hint">нажмите</span></div>
+        <div class="flip__back">
+          <p>Поколачивание по оси сегмента (по пятке — при переломе голени/бедра, по локтю — при переломе плеча) даёт резкую локализованную боль.</p>
+          <p class="warn">Применяют только при подозрении на перелом и отсутствии достоверных признаков.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="mini-card">
+      <h4>Осмотр и пальпация</h4>
+      <ul class="tight">
+        <li>вынужденное положение, деформация («штык» — при смещении по ширине);</li>
+        <li>укорочение/удлинение, отёк, кровоподтёки, раны;</li>
+        <li>пальпация от периферии к центру, сравнительная;</li>
+        <li>пульс и чувствительность дистальнее перелома;</li>
+        <li>симптом «прилипшей пятки» при переломе шейки бедра.</li>
+      </ul>
+    </div>
+    <div class="mini-card">
+      <h4>Измерение длины</h4>
+      <p><b>Абсолютная:</b> плечо — большой бугорок → латеральный надмыщелок; бедро — верхушка большого вертела → латеральный надмыщелок; голень — медиальный мыщелок б/берцовой кости → медиальная лодыжка.</p>
+      <p><b>Относительная:</b> от постоянных точек (акромион, передняя верхняя ость, пупок) — меняется при вынужденном положении.</p>
+      <p class="ex">При переломе меняются <b>обе</b> длины; при вывихе — преимущественно относительная.</p>
+    </div>
+  </div>
+
+  <div class="card card--flat">
+    <p><b>Минимальный тест функции:</b> при переломах плеча и в/3 предплечья — <b>активные движения в суставах кисти и пальцев</b>; при переломах бедра и голени — <b>активное сгибание и разгибание пальцев стопы</b>. Это одновременно контроль нервов и кровообращения и профилактика тугоподвижности.</p>
+  </div>
+</section>
+
+<section class="topic" id="t8" data-num="08" data-title="Правила рентгенографии" data-short="Правила рентгенографии">
+  <div class="topic__head">
+    <span class="topic__num">08</span>
+    <div>
+      <h3>Правила рентгенографии при подозрении на перелом</h3>
+      <p class="topic__lead">Клинические признаки позволяют заподозрить перелом — объективизирует диагноз рентген, и к нему есть жёсткие правила.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 200" role="img" aria-label="Две проекции">
+      <g>
+        <rect x="40" y="30" width="120" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <path d="M100,48 C74,72 74,124 100,152" stroke="#1f4e79" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <path d="M64,100 H136" stroke="#dc2626" stroke-width="3"/>
+        <text x="100" y="188" text-anchor="middle" font-size="11" font-weight="600">Прямая проекция</text>
+        <text x="100" y="20" text-anchor="middle" font-size="10" fill="#64748b">видно боковое смещение</text>
+
+        <rect x="220" y="30" width="120" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <path d="M280,48 C258,72 258,124 280,152" stroke="#1f4e79" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <path d="M262,100 H298 M262,100 L262,110" stroke="#dc2626" stroke-width="3" fill="none"/>
+        <text x="280" y="188" text-anchor="middle" font-size="11" font-weight="600">Боковая проекция</text>
+        <text x="280" y="20" text-anchor="middle" font-size="10" fill="#64748b">видно смещение кпереди/кзади</text>
+      </g>
+      <g transform="translate(400,26)" font-size="11" fill="#0f172a">
+        <text x="0" y="0" font-weight="700" font-size="12" fill="#12263f">Правила</text>
+        <text x="0" y="24">1. Рентген обязателен при любом подозрении —</text>
+        <text x="12" y="40" fill="#475569">даже при достоверных клинических признаках.</text>
+        <text x="0" y="62">2. Минимум две проекции (прямая + боковая).</text>
+        <text x="0" y="84">3. Захват смежных суставов, весь сегмент.</text>
+        <text x="0" y="106">4. Шину не снимать — снимок сквозь иммобилизацию.</text>
+        <text x="0" y="128">5. Сравнение со здоровой стороной (дети, ротация).</text>
+        <text x="0" y="150">6. Повторные снимки в динамике (после репозиции,</text>
+        <text x="12" y="166" fill="#475569">остеосинтеза, для контроля консолидации).</text>
+      </g>
+    </svg>
+    <figcaption>Почему одной проекции недостаточно</figcaption>
+  </figure>
+
+  <p class="bridge"><b>Дополнение:</b> при сложных внутрисуставных переломах, переломах таза, позвоночника и скрытых переломах (шейка бедра, ладьевидная кость, рёбра) — <b>КТ</b>; при подозрении на повреждение сосудов — <b>ангиография/КТ-ангиография</b>; при стрессовых переломах — МРТ или сцинтиграфия.</p>
+</section>
+
+<section class="topic" id="t9" data-num="09" data-title="Задачи, этапы, принципы и методы лечения" data-short="Задачи · этапы · принципы · методы">
+  <div class="topic__head">
+    <span class="topic__num">09</span>
+    <div>
+      <h3>«Задачи», «этапы», «принципы», «методы» лечения переломов</h3>
+      <p class="topic__lead">Четыре понятия образуют иерархию: зачем → когда → по каким правилам → чем именно.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 216" role="img" aria-label="Задачи, этапы, принципы и методы лечения">
+      <g>
+        <rect x="0" y="6" width="150" height="40" rx="8" fill="#12263f"/>
+        <text x="75" y="31" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ЗАДАЧИ</text>
+        <rect x="158" y="6" width="602" height="40" rx="8" fill="#f2f7fc" stroke="#dbe4ee"/>
+        <text x="174" y="31" font-size="11.5" fill="#334155">спасти жизнь · восстановить анатомию · добиться сращения · вернуть функцию</text>
+      </g>
+      <g>
+        <rect x="0" y="56" width="150" height="40" rx="8" fill="#1f4e79"/>
+        <text x="75" y="81" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ЭТАПЫ</text>
+        <rect x="158" y="56" width="602" height="40" rx="8" fill="#f2f7fc" stroke="#dbe4ee"/>
+        <text x="174" y="81" font-size="11.5" fill="#334155">первая помощь → стационар → поликлинический этап и реабилитация</text>
+      </g>
+      <g>
+        <rect x="0" y="106" width="150" height="40" rx="8" fill="#0f766e"/>
+        <text x="75" y="131" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ПРИНЦИПЫ</text>
+        <rect x="158" y="106" width="602" height="40" rx="8" fill="#f2f7fc" stroke="#dbe4ee"/>
+        <text x="174" y="131" font-size="11.5" fill="#334155">репозиция · иммобилизация · функциональное лечение (триада Беллера)</text>
+      </g>
+      <g>
+        <rect x="0" y="156" width="150" height="40" rx="8" fill="#b45309"/>
+        <text x="75" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">МЕТОДЫ</text>
+        <rect x="158" y="156" width="602" height="40" rx="8" fill="#f2f7fc" stroke="#dbe4ee"/>
+        <text x="174" y="181" font-size="11.5" fill="#334155">консервативные (гипс, вытяжение) и оперативные (остеосинтез)</text>
+      </g>
+    </svg>
+    <figcaption>Иерархия понятий лечения</figcaption>
+  </figure>
+
+  <div class="accordion" data-acc>
+    <div class="acc-item">
+      <button class="acc-item__head">Задачи лечения <span>+</span></button>
+      <div class="acc-item__body">
+        <ol class="tight">
+          <li>спасти жизнь и устранить последствия травмы (шок, кровотечение, повреждения органов);</li>
+          <li>восстановить анатомию — сопоставить и удержать отломки;</li>
+          <li>добиться сращения в оптимальные сроки;</li>
+          <li>восстановить функцию и трудоспособность, предупредить инвалидность;</li>
+          <li>предупредить инфекцию при открытых переломах.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Этапы лечения <span>+</span></button>
+      <div class="acc-item__body">
+        <ol class="tight">
+          <li><b>первая медицинская помощь</b> на месте и при транспортировке: остановка кровотечения, обезболивание, асептическая повязка, иммобилизация, бережная доставка;</li>
+          <li><b>стационар</b>: окончательная диагностика, противошоковая терапия, репозиция и фиксация, операции, борьба с осложнениями;</li>
+          <li><b>поликлинический этап</b>: ЛФК, массаж, физиотерапия, восстановление трудоспособности.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Принципы лечения <span>+</span></button>
+      <div class="acc-item__body">
+        <p>Триада Беллера: <b>репозиция → иммобилизация → функциональное лечение</b>; плюс адекватное обезболивание, стимулирующая терапия и профилактика осложнений.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Методы лечения <span>+</span></button>
+      <div class="acc-item__body">
+        <p><b>Консервативные:</b> гипсовые и пластмассовые повязки (лонгетные, циркулярные, лонгетно-циркулярные, мостовидные, окончатые, торакобрахиальные, кокситные); скелетное, накожное (по Шаде), манжетное вытяжение.</p>
+        <p><b>Оперативные (остеосинтез):</b> погружной — интрамедуллярный, экстрамедуллярный (пластины, шурупы), чрескостный (спицы, винты, болты, серкляж); наружный — внеочаговый компрессионно-дистракционный (аппарат Илизарова); эндопротезирование.</p>
+        <p><b>Показания к операции:</b> абсолютные — открытый перелом, повреждение сосудов/нервов/органов, отрывной перелом, интерпозиция, невозможность закрытой репозиции; противопоказания — шок, тяжёлые сопутствующие болезни, гнойный процесс в зоне перелома.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="topic" id="t10" data-num="10" data-title="Первая помощь и транспортная иммобилизация" data-short="Первая помощь и шинирование">
+  <div class="topic__head">
+    <span class="topic__num">10</span>
+    <div>
+      <h3>Первая помощь. Транспортное шинирование. Обезболивание</h3>
+      <p class="topic__lead">Первый этап лечения; от него зависит, доедет ли пострадавший без шока и вторичного смещения.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 150" role="img" aria-label="Алгоритм первой помощи">
+      <g font-size="10.5">
+        <rect x="8" y="30" width="130" height="46" rx="9" fill="#dc2626"/>
+        <text x="73" y="50" text-anchor="middle" fill="#fff" font-weight="700">1 · Кровотечение</text>
+        <text x="73" y="66" text-anchor="middle" fill="#fee2e2" font-size="9">жгут / давящая повязка</text>
+
+        <rect x="158" y="30" width="130" height="46" rx="9" fill="#b45309"/>
+        <text x="223" y="50" text-anchor="middle" fill="#fff" font-weight="700">2 · Обезболивание</text>
+        <text x="223" y="66" text-anchor="middle" fill="#fde9cc" font-size="9">анальгетик в/м, закись азота</text>
+
+        <rect x="308" y="30" width="130" height="46" rx="9" fill="#0f766e"/>
+        <text x="373" y="50" text-anchor="middle" fill="#fff" font-weight="700">3 · Повязка</text>
+        <text x="373" y="66" text-anchor="middle" fill="#d7f0eb" font-size="9">асептическая, без ревизии</text>
+
+        <rect x="458" y="30" width="130" height="46" rx="9" fill="#1f4e79"/>
+        <text x="523" y="50" text-anchor="middle" fill="#fff" font-weight="700">4 · Иммобилизация</text>
+        <text x="523" y="66" text-anchor="middle" fill="#d6e4f2" font-size="9">шина, 2–3 сустава</text>
+
+        <rect x="608" y="30" width="140" height="46" rx="9" fill="#12263f"/>
+        <text x="678" y="50" text-anchor="middle" fill="#fff" font-weight="700">5 · Транспортировка</text>
+        <text x="678" y="66" text-anchor="middle" fill="#cbd5e1" font-size="9">бережная, по показаниям</text>
+      </g>
+      <g stroke="#94a3b8" stroke-width="1.6" marker-end="url(#ar1)">
+        <path d="M140,53 H154"/><path d="M290,53 H304"/><path d="M440,53 H454"/><path d="M590,53 H604"/>
+      </g>
+      <text x="16" y="110" font-size="10.5" fill="#475569">Открытый перелом: сначала кровотечение и повязка, затем шина; отломки в рану НЕ погружать.</text>
+      <text x="16" y="128" font-size="10.5" fill="#475569">Местную анестезию на догоспитальном этапе не применяют (невозможна асептика).</text>
+    </svg>
+    <figcaption>Порядок действий на месте происшествия</figcaption>
+  </figure>
+
+  <div class="grid2">
+    <div class="mini-card">
+      <h4>Правила транспортной иммобилизации</h4>
+      <ul class="tight">
+        <li>иммобилизуют <b>два смежных сустава</b>, при переломах плеча и бедра — <b>три</b>;</li>
+        <li>шина достаточной длины, моделируется по здоровой конечности;</li>
+        <li>накладывают на одежду/подкладку, прокладки в области костных выступов;</li>
+        <li>физиологически выгодное положение, без насильственного исправления деформации;</li>
+        <li>концы пальцев оставляют открытыми — контроль кровообращения;</li>
+        <li>фиксация бинтами от периферии к центру, без сдавления.</li>
+      </ul>
+    </div>
+    <div class="mini-card">
+      <h4>Виды шин</h4>
+      <p><b>Стандартные:</b> Дитерихса (бедро), Крамера (плечо, предплечье, голень), пневматические и вакуумные, Еланского.</p>
+      <p><b>Импровизированные:</b> доска, лыжа, ветки, картон.</p>
+      <p><b>Простейшие:</b> аутоиммобилизация (рука к туловищу, нога к здоровой ноге), деротационный сапожок, мешочки с песком.</p>
+    </div>
+  </div>
+
+  <figure class="fig">
+    <svg viewBox="0 0 760 170" role="img" aria-label="Шина Дитерихса">
+      <g transform="translate(30,10)">
+        <rect x="60" y="120" width="90" height="18" rx="4" fill="#94a3b8"/>
+        <text x="105" y="152" text-anchor="middle" font-size="10" fill="#475569">подошва — накладывают первой</text>
+        <path d="M150,124 H176" stroke="#475569" stroke-width="2"/>
+        <circle cx="182" cy="124" r="6" fill="none" stroke="#475569" stroke-width="2"/>
+        <path d="M70,120 V40 M140,120 V40" stroke="#1f4e79" stroke-width="7" stroke-linecap="round"/>
+        <path d="M40,40 H196" stroke="#1f4e79" stroke-width="7" stroke-linecap="round"/>
+        <path d="M188,124 V44" stroke="#16a34a" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="242" y="60" font-size="10" fill="#0f766e">наружная деталь →</text>
+        <text x="242" y="76" font-size="10" fill="#0f766e">в подмышечную впадину</text>
+        <text x="242" y="100" font-size="10" fill="#0f766e">внутренняя → в паховую область</text>
+        <text x="242" y="124" font-size="10" fill="#0f766e">шнур + палочка-закрутка = вытяжение</text>
+      </g>
+    </svg>
+    <figcaption>Шина Дитерихса: последовательность и смысл деталей</figcaption>
+  </figure>
+
+  <div class="card">
+    <p><b>Обезболивание при транспортировке:</b> наркотические и ненаркотические анальгетики (промедол, омнопон, кеторолак, трамадол), в тяжёлых случаях — лёгкий наркоз (закись азота с кислородом), при шоке — инфузионная терапия. Это <b>противошоковое мероприятие</b>, а не «комфорт».</p>
+  </div>
+</section>
+
+<section class="topic" id="t11" data-num="11" data-title="Лечение в стационаре. Принципы Беллера и Каплана" data-short="Стационар: Беллер и Каплан">
+  <div class="topic__head">
+    <span class="topic__num">11</span>
+    <div>
+      <h3>Лечение в стационаре. Принципы Беллера и Каплана. Обезболивание</h3>
+      <p class="topic__lead">Практическая реализация принципов и методов; качество этого этапа определяет, срастётся ли перелом первично.</p>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="mini-card mini-card--teal">
+      <h4>Триада Беллера</h4>
+      <ol class="tight">
+        <li><b>Репозиция</b> — фиксируют центральный отломок и вытягивают за периферический по оси центрального; устраняют смещение по длине, ширине, оси и под углом (допустимо по ширине в пределах кортикального слоя).</li>
+        <li><b>Иммобилизация</b> — удержание до сращения: гипс, вытяжение, остеосинтез.</li>
+        <li><b>Функциональное лечение</b> — ранняя функция при поздней нагрузке.</li>
+      </ol>
+    </div>
+    <div class="mini-card">
+      <h4>Шесть принципов Каплана</h4>
+      <ol class="tight">
+        <li>неотложность и адекватность помощи;</li>
+        <li>полноценное обезболивание;</li>
+        <li>анатомическое сопоставление отломков;</li>
+        <li>прочная и длительная иммобилизация до консолидации;</li>
+        <li>раннее функциональное лечение;</li>
+        <li>индивидуальный подход и активная тактика.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="calc" data-calc>
+    <div class="calc__head">
+      <h4>Интерактив: шоковый индекс Альговера</h4>
+      <p>И = ЧСС / систолическое АД. Норма 0,5–0,6.</p>
+    </div>
+    <div class="calc__body">
+      <label>Пульс, уд/мин <input type="number" id="calcPulse" value="120" min="30" max="220"></label>
+      <label>АД систолическое, мм рт. ст. <input type="number" id="calcSbp" value="90" min="40" max="220"></label>
+      <div class="calc__out" id="calcOut">
+        <span class="calc__num">1,33</span>
+        <span class="calc__txt">Кровопотеря около 30–40 % ОЦК — тяжёлый шок</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion" data-acc>
+    <div class="acc-item">
+      <button class="acc-item__head">Способы обезболивания перелома <span>+</span></button>
+      <div class="acc-item__body">
+        <ul class="tight">
+          <li><b>Блокада области перелома:</b> 0,25 % новокаин послойно до гематомы, затем 1–2 % раствор в гематому (20–40 мл); игла в гематоме — если в шприце кровь с капельками жира. Выполняет врач в перевязочной/операционной.</li>
+          <li><b>Проводниковая (регионарная) анестезия</b> — блокада нервных стволов, в том числе под УЗИ.</li>
+          <li><b>Внутритазовая блокада по Школьникову–Селиванову</b>, футлярные блокады.</li>
+          <li><b>Общее обезболивание:</b> наркоз, внутривенная анестезия, спинномозговая/эпидуральная — при сложных, множественных переломах и операциях.</li>
+          <li><b>Системная анальгезия</b> — как компонент противошоковой терапии.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Методы стационарного лечения и ориентиры <span>+</span></button>
+      <div class="acc-item__body">
+        <ul class="tight">
+          <li><b>Гипсовые повязки:</b> два смежных сустава (плечо, бедро — три); окончатые и мостовидные — при открытых переломах; торакобрахиальная — при переломе плеча, кокситная — бедра.</li>
+          <li><b>Скелетное вытяжение:</b> спица Киршнера через бугристость большеберцовой кости при переломе бедра; груз ≈ 1/7 (15 %) массы тела при переломе бедра, 1/14 (7–10 %) — при голени, 3–5 кг — при плече; ножной конец кровати приподнимают для противотяги; шина Беллера с отведением по Гориневской.</li>
+          <li><b>Липкопластырное вытяжение по Шаде</b> — у детей до 3 лет.</li>
+          <li><b>Остеосинтез:</b> металлоконструкции удаляют не ранее 6–12 месяцев.</li>
+          <li><b>ЛФК — со 2-го дня</b>, массаж, физиотерапия, стимулирующая терапия.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-item__head">Осложнения, о которых нужно помнить <span>+</span></button>
+      <div class="acc-item__body">
+        <ul class="tight">
+          <li><b>Замедленная консолидация</b> — причины общего характера (возраст, диабет, онкология, анемия) и местные (кровоснабжение, иннервация).</li>
+          <li><b>Ложный сустав</b> — главная причина интерпозиция мягких тканей; рентген: щель + замыкательные пластинки.</li>
+          <li><b>Неправильное сращение</b>, тугоподвижность, <b>анкилоз</b> (полное отсутствие движений).</li>
+          <li>При сдавлении гипсом (усиление болей, цианоз пальцев) — <b>немедленно ослабить или заменить повязку</b>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <h4>Проверить себя</h4>
+      <p>128 вопросов с разбором каждого варианта ответа — во вкладке «Тренажёр».</p>
+    </div>
+    <button class="btn btn--primary" data-goto="trainer">К тренажёру →</button>
+  </div>
+</section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ТРЕНАЖЁР ================= -->
+  <section class="view" id="view-trainer">
+
+    <!-- настройка -->
+    <div id="setupScreen" class="trainer-setup">
+      <div class="setup-card">
+        <h2>Тренажёр по тестам</h2>
+        <p>128 вопросов из двух методичек: 73 — диагностика переломов, 55 — лечение. У каждого вопроса есть разбор: почему верный вариант верен и почему выбранный вами — нет.</p>
+
+        <div class="setup-block">
+          <h4>Режим работы</h4>
+          <div class="mode-grid">
+            <button class="mode is-active" data-mode="learn" type="button">
+              <div class="mode__t">Заучивание <span class="mode__badge">все ответы сразу</span></div>
+              <div class="mode__d">Правильный вариант подсвечен зелёным и виден сразу вместе с пояснением. Можно нажимать на другие варианты — покажу, почему они неверны. Хорошо для первого прохода.</div>
+            </button>
+            <button class="mode" data-mode="test" type="button">
+              <div class="mode__t">Самопроверка <span class="mode__badge mode__badge--blue">ответ после выбора</span></div>
+              <div class="mode__d">Ответ открывается только после вашего выбора: верный — зелёным, ошибочный — красным, с комментарием, почему он неверен. Ведётся счёт и список ошибок.</div>
+            </button>
+          </div>
+        </div>
+
+        <div class="setup-block">
+          <h4>Набор вопросов</h4>
+          <div class="seg">
+            <button data-set="all" class="is-active" type="button">Все (128)</button>
+            <button data-set="s1" type="button">Набор 1 · диагностика (73)</button>
+            <button data-set="s2" type="button">Набор 2 · лечение (55)</button>
+          </div>
+          <p class="hint-sm" id="poolInfo" style="margin-top:8px">Вопросов в наборе: 128</p>
+        </div>
+
+        <div class="setup-block">
+          <h4>Порядок</h4>
+          <label class="hint-sm" style="display:flex;align-items:center;gap:8px;cursor:pointer">
+            <input type="checkbox" id="shuffleToggle"> перемешивать вопросы
+          </label>
+        </div>
+
+        <div class="setup-actions">
+          <button class="btn btn--solid" id="startBtn" type="button">Начать</button>
+          <span class="hint-sm">Горячие клавиши: <span class="kbd">1</span>–<span class="kbd">4</span> — выбор, <span class="kbd">←</span> <span class="kbd">→</span> — навигация</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- вопрос -->
+    <div id="quizScreen" class="quiz" style="display:none">
+      <div class="quiz__top">
+        <span class="quiz__stat"><span id="qCount">1 / 1</span></span>
+        <div class="quiz__bar" id="qProgress"><i></i></div>
+        <span class="quiz__stat">
+          <span>верно: <b id="qRight">0</b></span>
+          <span>ошибок: <b id="qWrong">0</b></span>
+        </span>
+        <button class="btn btn--sm btn--ghost" id="quitBtn" type="button">Выйти</button>
+      </div>
+
+      <div class="qcard">
+        <div class="qmeta">
+          <span class="tag" id="qSet">Набор</span>
+          <span class="tag tag--amber" id="qNum">Вопрос 1</span>
+        </div>
+        <div class="qtext" id="qText"></div>
+        <div class="opts" id="qOpts"></div>
+        <div id="qFeedback"></div>
+      </div>
+
+      <div class="quiz__nav">
+        <button class="btn" id="prevBtn" type="button">← Назад</button>
+        <button class="btn btn--solid" id="nextBtn" type="button">Далее →</button>
+        <span class="spacer"></span>
+        <span class="hint-sm">Быстрый переход:</span>
+      </div>
+      <div class="qlist" id="qList"></div>
+    </div>
+
+    <!-- результат -->
+    <div id="resultScreen" class="result" style="display:none">
+      <div class="result__score" id="resScore">0<span> / 0</span></div>
+      <div class="result__cap" id="resCap"></div>
+      <div class="result__grid">
+        <div class="result__cell"><b id="resTotal">0</b><span>вопросов</span></div>
+        <div class="result__cell result__cell--ok"><b id="resRight">0</b><span>верно</span></div>
+        <div class="result__cell result__cell--bad"><b id="resWrong">0</b><span>ошибок</span></div>
+      </div>
+      <div class="result__actions">
+        <button class="btn btn--solid" id="restartBtn" type="button">Пройти заново</button>
+        <button class="btn" id="againWrong" type="button" style="display:none">Только ошибки</button>
+        <button class="btn" id="toSetupBtn" type="button">Изменить режим</button>
+        <button class="btn btn--ghost" data-goto="theory" type="button">К теории</button>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Учебный материал по теме «Переломы костей» (общая хирургия). Составлен по лекциям кафедры общей хирургии и дополнен данными учебников. Не заменяет учебник и клинические рекомендации.</p>
+  <p style="margin-top:6px">PDF-версия конспекта: <a href="docs/perelomy_konspekt.pdf" target="_blank" rel="noopener">скачать конспект с ответами и тестами</a></p>
+</footer>
+
+<script>window.QUESTIONS = [{"id": "s1-1","set": "s1","n": 1,"q": "НАИБОЛЕЕ ВЕРОЯТНОЕ СОЧЕТАНИЕ МЕХАНИЗМА ТРАВМЫ И ВИДА ПЕРЕЛОМА?","opts": ["Прямой удар и винтообразный перелом","Падение с высоты и вколоченный перелом","Ротационный механизм и оскольчатый перелом","Резкое напряжение мышц и поперечный перелом диафиза"],"correct": 2,"why": "Падение с высоты — это осевая нагрузка: сила идёт вдоль оси кости, отломки «вколачиваются» друг в друга, поэтому типичен вколоченный перелом.","not": {"1": "Прямой удар обычно даёт поперечный или оскольчатый перелом; винтообразный возникает от скручивания (ротации), а не от удара.","3": "Ротационный механизм закручивает кость по спирали — образуется винтообразный перелом, а не оскольчатый. Оскольчатый — следствие высокой энергии и прямого удара.","4": "Резкое напряжение мышц отрывает место их прикрепления — возникает отрывной перелом (апофиза, бугристости), а не поперечный перелом диафиза."}},{"id": "s1-2","set": "s1","n": 2,"q": "КАКОЙ ИЗ СИМПТОМОВ АБСОЛЮТНО ДОСТОВЕРЕН ДЛЯ ПЕРЕЛОМА?","opts": ["Болезненность при пальпации","Припухлость в области травмы","Крепитация отломков","Кровоподтек"],"correct": 3,"why": "Крепитация (костный хруст при трении отломков) — абсолютный, достоверный признак перелома: такой звук может дать только кость.","not": {"1": "Болезненность при пальпации бывает при ушибе, растяжении, воспалении мягких тканей — это относительный (вероятный) признак.","2": "Припухлость появляется при ушибе, гематоме, воспалении — тоже только относительный признак.","4": "Кровоподтёк говорит о кровоизлиянии в мягкие ткани, но не доказывает перелом кости."}},{"id": "s1-3","set": "s1","n": 3,"q": "КАКОЙ ВИД ПЕРЕЛОМА НАИБОЛЕЕ ВЕРОЯТЕН ПРИ ПОВРЕЖДЕНИЯХ С ПЕРЕГИБОМ СЕГМЕНТА?","opts": ["Поперечный перелом с угловым смещением","Косой перелом без смещения","Винтообразный перелом со смещением по длине с захождением отломков","Вколоченный перелом"],"correct": 1,"why": "При перегибе (сгибании) сегмента кость ломается поперёк и отломки встают под углом — типичен поперечный перелом с угловым смещением.","not": {"2": "Косой перелом возникает при сдвиге/срезе, а не при перегибе; кроме того, «без смещения» — не характерно для перегиба.","3": "Винтообразный перелом с захождением — результат ротации (скручивания), а не перегиба.","4": "Вколоченный перелом даёт осевая (продольная) нагрузка, а не перегиб."}},{"id": "s1-4","set": "s1","n": 4,"q": "КАКОЙ СИМПТОМ НЕДОСТОВЕРЕН ДЛЯ ДИАФИЗАРНОГО ПЕРЕЛОМА ПЛЕЧА?","opts": ["Патологическая подвижность","Крепитация отломков","Усиление венозного рисунка на плече","Выраженная деформация на уровне диафиза, появившаяся при травме"],"correct": 3,"why": "Усиление венозного рисунка не относится к признакам перелома: это симптом нарушения венозного оттока (тромбоз, сдавление) и для диафизарного перелома плеча недостоверен.","not": {"1": "Патологическая подвижность вне сустава — достоверный признак перелома диафиза.","2": "Крепитация отломков — достоверный признак перелома.","4": "Деформация, появившаяся при травме на уровне диафиза, — достоверный признак перелома со смещением."}},{"id": "s1-5","set": "s1","n": 5,"q": "КАКИЕ МИНИМАЛЬНЫЕ ИССЛЕДОВАНИЯ ФУНКЦИИ КИСТИ ОБЯЗАТЕЛЬНЫ ПРИ ПЕРЕЛОМАХ ПЛЕЧА И В/3 ПРЕДПЛЕЧЬЯ?","opts": ["Активные движения в суставах кисти, пальцев","Пассивные движения пальцами","Динамометрия кисти","Измерение объема движений кисти и пальцев"],"correct": 1,"why": "Минимальный обязательный тест — активные движения в суставах кисти и пальцев: если пациент может сам согнуть/разогнуть пальцы, значит, кровоснабжение и нервы дистальнее перелома сохранены.","not": {"2": "Пассивные движения выполняет врач — они не дают информации о сохранности нервов и функции, а при переломе могут сместить отломки.","3": "Динамометрия требует усилия и нагрузки, при свежем переломе она не обязательна и небезопасна.","4": "Измерение объёма движений — дополнительный метод, а не минимально необходимый."}},{"id": "s1-6","set": "s1","n": 6,"q": "КАКОЙ ВИД ПЕРЕЛОМА НАИБОЛЕЕ ВЕРОЯТЕН ПРИ ОГНЕСТРЕЛЬНОМ РАНЕНИИ?","opts": ["Оскольчатый перелом","Отрывной перелом апофиза","Закрытый перелом диафиза","Косой перелом двухкостных сегментов"],"correct": 1,"why": "Огнестрельный снаряд передаёт тканям огромную энергию и разрывает кость на множество фрагментов — типичен оскольчатый перелом (и он всегда открытый).","not": {"2": "Отрывной перелом апофиза возникает от тяги мышцы, а не от огнестрельного ранения.","3": "Огнестрельный перелом всегда открытый (есть рана), «закрытым» он быть не может.","4": "Косой перелом двух костей — результат сдвига/перегиба, а не огнестрельного воздействия."}},{"id": "s1-7","set": "s1","n": 7,"q": "В КАКОМ ОТВЕТЕ ПРАВИЛЬНО НАЗВАНО НАИБОЛЕЕ ЧАСТО ВСТРЕЧАЮЩЕЕСЯ СОЧЕТАНИЕ МЕХАНИЗМА ПОВРЕЖДЕНИЯ И ВИДА ПЕРЕЛОМА?","opts": ["Ротационный механизм – винтообразный перелом","Прямой удар – косой перелом","Падение с осевой нагрузкой на сегмент – оскольчатый перелом","Огнестрельное ранение – перелом по типу «зеленой ветки»"],"correct": 1,"why": "Самое частое и самое «геометрически» закономерное сочетание: скручивание (ротация) даёт винтообразный (спиральный) перелом.","not": {"2": "Прямой удар чаще даёт поперечный или оскольчатый перелом; косой — результат сдвига.","3": "Осевая нагрузка (падение на выпрямленную конечность) даёт вколоченный или компрессионный перелом, а не оскольчатый.","4": "Перелом по типу «зелёной ветки» — детский поднадкостничный перелом от перегиба; при огнестрельном ранении его не бывает."}},{"id": "s1-8","set": "s1","n": 8,"q": "ПРИ ИЗМЕРЕНИИ ОКАЗАЛОСЬ, ЧТО ИЗМЕНЕНЫ И АБСОЛЮТНАЯ, И ОТНОСИТЕЛЬНАЯ ДЛИНА БЕДРА. КАКОЙ ДИАГНОЗ ПОДТВЕРЖДАЕТСЯ ЭТИМ СИМПТОМОМ?","opts": ["Вывих бедра","Ушиб бедра","Перелом бедра","Гемартроз"],"correct": 3,"why": "При переломе меняются обе длины: абсолютная — из-за смещения отломков по длине (укорочение), относительная — из-за вынужденного положения конечности.","not": {"1": "При вывихе бедра меняется главным образом относительная длина (вынужденное положение), а абсолютная остаётся прежней.","2": "При ушибе длина конечностей не меняется вообще.","4": "Гемартроз (кровь в суставе) даёт увеличение объёма сустава, но не укорочение сегмента."}},{"id": "s1-9","set": "s1","n": 9,"q": "КАКОЙ ВИД ПЕРЕЛОМА НАИБОЛЕЕ ВЕРОЯТЕН ПРИ ТРАВМЕ ВСЛЕДСТВИЕ НАПРЯЖЕННОГО РАСТЯЖЕНИЯ СЕГМЕНТОВ РУКИ ИЛИ НОГИ?","opts": ["Отрывной перелом апофиза","Поперечный перелом диафиза","Винтообразный перелом","Вколоченный перелом"],"correct": 1,"why": "Резкое напряжение мышц «тянет» за место прикрепления и отрывает его — возникает отрывной перелом апофиза (бугристости, надмыщелка).","not": {"2": "Поперечный перелом диафиза возникает при перегибе или прямом ударе.","3": "Винтообразный перелом — результат ротации.","4": "Вколоченный перелом — результат осевой нагрузки."}},{"id": "s1-10","set": "s1","n": 10,"q": "КАКОЙ ВИД ПЕРЕЛОМА НАИМЕНЕЕ ВЕРОЯТЕН ПРИ НЕПОСРЕДСТВЕННОМ УДАРЕ ПО СРЕДНЕЙ ТРЕТИ ГОЛЕНИ С ПЕРЕГИБОМ ЕЕ?","opts": ["Оскольчатый","Поперечный перелом с угловым смещением","Винтообразный без смещения","Поперечный со смещением по ширине"],"correct": 3,"why": "При прямом ударе с перегибом голени образуются поперечные (с угловым или боковым смещением) либо оскольчатые переломы; винтообразный перелом требует скручивания, которого при таком механизме нет.","not": {"1": "Оскольчатый перелом при прямом ударе типичен.","2": "Поперечный с угловым смещением — классический результат перегиба.","4": "Поперечный со смещением по ширине также возможен при прямом ударе."}},{"id": "s1-11","set": "s1","n": 11,"q": "У БОЛЬНОГО ПОСЛЕ ПАДЕНИЯ ПОЯВИЛОСЬ ОГРАНИЧЕНИЕ ДВИЖЕНИЙ В ТАЗОБЕДРЕННОМ СУСТАВЕ, СИНДРОМ «ПРИЛИПШЕЙ ПЯТКИ», РОТАЦИЯ СТОПЫ КНАРУЖИ. НЕОБХОДИМО ЗАПОДОЗРИТЬ:","opts": ["Перелом голени","Перелом бедра","Вывих стопы","Травму большеберцового нерва"],"correct": 2,"why": "Симптом «прилипшей пятки» + наружная ротация стопы + ограничение движений в тазобедренном суставе — классическая триада перелома бедра (чаще шейки/вертельной зоны).","not": {"1": "При переломе голени страдает голеностопный/коленный сустав, а «прилипшая пятка» и наружная ротация не характерны.","3": "Вывих стопы даёт деформацию в области голеностопного сустава, но не «прилипшую пятку».","4": "Травма большеберцового нерва проявляется нарушением чувствительности и свисанием стопы, а не ротацией и «прилипшей пяткой»."}},{"id": "s1-12","set": "s1","n": 12,"q": "ОБЯЗАТЕЛЬНО ЛИ ОБСЛЕДОВАНИЕ ПЕРИФЕРИЧЕСКОЙ ИННЕРВАЦИИ ПРИ ПЕРЕЛОМАХ ЛЮБОЙ ЛОКАЛИЗАЦИИ?","opts": ["Нет","Да","При подозрении на повреждение нерва","При сопутствующих заболеваниях нервной системы"],"correct": 2,"why": "Да, всегда: отломки могут повредить нерв в любом сегменте, поэтому пульс и чувствительность дистальнее перелома проверяют обязательно — до и после иммобилизации.","not": {"1": "«Нет» — неверно: пропущенное повреждение нерва приводит к тяжёлым последствиям.","3": "Обследовать нужно не только «при подозрении» — подозрение появляется как раз по результатам проверки.","4": "Сопутствующие болезни нервной системы лишь затрудняют трактовку, но не отменяют обследование."}},{"id": "s1-13","set": "s1","n": 13,"q": "В КАКОМ ОТВЕТЕ ПРАВИЛЬНО НАЗВАНЫ ВИДЫ ПЕРЕЛОМА, НАИБОЛЕЕ ХАРАКТЕРНЫЕ ДЛЯ РАННЕГО ДЕТСКОГО ВОЗРАСТА?","opts": ["Мелкооскольчатые, поперечные диафизарные переломы, переломы губчатых костей","Переломы-вывихи с большим смещением отломков, множественные переломы","Эпифизиолизы, поднадкостничные","Открытые переломы, подвертельные переломы бедра"],"correct": 3,"why": "У маленьких детей надкостница толстая и прочная, а зоны роста открыты: типичны эпифизиолизы и поднадкостничные переломы («зелёная ветка»).","not": {"1": "Мелкооскольчатые и поперечные диафизарные переломы, переломы губчатых костей — удел взрослых и пожилых.","2": "Переломо-вывихи с большим смещением и множественные переломы у маленьких детей редки.","4": "Открытые и подвертельные переломы бедра в раннем детстве практически не встречаются."}},{"id": "s1-14","set": "s1","n": 14,"q": "БОЛЬНАЯ, ПЕРЕНЕСШАЯ 3 ГОДА НАЗАД ОПЕРАЦИЮ ПО ПОВОДУ РАКА МОЛОЧНОЙ ЖЕЛЕЗЫ, ЖАЛУЕТСЯ НА УПОРНЫЕ БОЛИ В ПЛЕЧЕ, УСИЛИВАЮЩИЕСЯ ПРИ ДВИЖЕНИИ, БЕЗ ТЕМПЕРАТУРНОЙ РЕАКЦИИ. О КАКОМ ПРОЦЕССЕ СЛЕДУЕТ ПОДУМАТЬ У ТАКОЙ БОЛЬНОЙ?","opts": ["Остеомиелит","Метастазы в кость с патологическим переломом","Ушиб плеча","Невралгия"],"correct": 2,"why": "Упорные боли в плече без температуры у пациентки, перенёсшей рак молочной железы, — типичная картина метастаза в кость с патологическим переломом.","not": {"1": "Остеомиелит даёт лихорадку, отёк, гиперемию, свищи — здесь этого нет.","3": "Ушиб не даёт упорных болей в течение длительного времени без причины.","4": "Невралгия не объясняет локальную боль в кости у онкологического больного."}},{"id": "s1-15","set": "s1","n": 15,"q": "ПРИ КАКОМ СОЧЕТАНИИ СИМПТОМОВ ПРИХОДИТСЯ ТОЛЬКО ЗАПОДОЗРИТЬ ВОЗМОЖНОСТЬ ПЕРЕЛОМА?","opts": ["Крепитация отломков + припухлость тканей","Патологическая подвижность + болезненность тканей при пальпации","Припухлость + болезненность тканей","Ограничение функции + штыкообразная деформация"],"correct": 3,"why": "Припухлость и болезненность — только относительные признаки: их достаточно, чтобы заподозрить перелом, но не чтобы его утверждать.","not": {"1": "Крепитация — достоверный признак: такой набор позволяет почти уверенно ставить диагноз.","2": "Патологическая подвижность — достоверный признак перелома.","4": "Штыкообразная деформация — достоверный признак смещения отломков."}},{"id": "s1-16","set": "s1","n": 16,"q": "ПРИ ПЕРЕЛОМЕ В\\3 ГОЛЕНИ У БОЛЬНОГО ВЫЯВЛЕНО ОТСУТСТВИЕ АКТИВНОГО РАЗГИБАНИЯ СТОПЫ. ВАШ ДИАГНОЗ?","opts": ["Перелом шейки м/берцовой кости + разрыв малоберцового нерва","Перелом б/берцовой кости с разрывом ахиллова сухожилия","Перелом обеих костей без повреждения нервов","Перелом в/3 голени + ушиб мягких тканей"],"correct": 1,"why": "Пассивное разгибание стопы обеспечивает малоберцовый (общий и глубокий) нерв; его повреждение при переломе шейки малоберцовой кости в верхней трети голени даёт «свисающую» стопу.","not": {"2": "При разрыве ахиллова сухожилия страдает подошвенное сгибание и перелом вовсе не обязателен.","3": "При переломе без повреждения нервов разгибание стопы сохраняется.","4": "Ушиб не объясняет полного отсутствия активного разгибания."}},{"id": "s1-17","set": "s1","n": 17,"q": "КАКОЙ ВИД ПЕРЕЛОМА ГОЛЕНИ НАИБОЛЕЕ ВЕРОЯТЕН ПРИ РОТАЦИОННОМ МЕХАНИЗМЕ ТРАВМЫ?","opts": ["Поперечный перелом одной б\\берцовой кости","Вколоченный перелом обеих костей голени","Винтообразный перелом обеих костей голени с боковым смещением на разных уровнях","Оскольчатый перелом диафиза малоберцовой кости"],"correct": 3,"why": "Ротация закручивает обе кости голени по спирали, и линии излома оказываются на разных уровнях — типичный винтообразный перелом обеих костей с боковым смещением.","not": {"1": "Изолированный поперечный перелом большеберцовой кости — результат прямого удара.","2": "Вколоченный перелом — результат осевой нагрузки.","4": "Оскольчатый перелом малоберцовой кости не характерен для ротации."}},{"id": "s1-18","set": "s1","n": 18,"q": "КАКОЕ СМЕЩЕНИЕ ОТЛОМКОВ НЕ ПРИВОДИТ К АНАТОМИЧЕСКОМУ УКОРОЧЕНИЮ БЕДРА?","opts": ["Угловое смещение","Смещение по длине с захождением","Смещение по длине с расхождением","Смещение по длине при многооскольчатом переломе"],"correct": 3,"why": "Анатомическое укорочение даёт только захождение отломков по длине; смещение по длине с расхождением, наоборот, удлиняет сегмент.","not": {"1": "Угловое смещение меняет ось, но не длину сегмента.","2": "Захождение отломков — прямое укорочение бедра.","4": "Многооскольчатый перелом с захождением также укорачивает сегмент."}},{"id": "s1-19","set": "s1","n": 19,"q": "В КАКИХ СЛУЧАЯХ МОЖНО ПРОВОДИТЬ РЕНТГЕНОГРАФИЮ, СНЯВ ТРАНСПОРТНУЮ ИММОБИЛИЗАЦИЮ?","opts": ["Если она влияет на качество рентгенограмм","Нельзя","При закрытых переломах","При отсутствии достоверных признаков перелома"],"correct": 2,"why": "Снимать транспортную иммобилизацию для рентгенографии нельзя: это риск вторичного смещения, усиления боли и кровотечения. Снимок делают, не снимая шину.","not": {"1": "Даже если шина «мешает», переукладывание без иммобилизации недопустимо — используют другие укладки/снимок сквозь шину.","3": "Правило действует независимо от того, закрытый перелом или открытый.","4": "При отсутствии достоверных признаков иммобилизация тем более нужна — перелом не исключён."}},{"id": "s1-20","set": "s1","n": 20,"q": "ПРИ КАКОМ ИЗ НАЗВАННЫХ ЗАБОЛЕВАНИЙ ВЕРОЯТЕН ПАТОЛОГИЧЕСКИЙ ПЕРЕЛОМ?","opts": ["Воспалительное поражение мягких тканей вокруг кости","Воспаление легких","Метастазы злокачественной опухоли","Тромбофлебит глубоких вен конечности"],"correct": 3,"why": "Патологический перелом возникает там, где кость разрушена изнутри процессом — типично для метастазов злокачественной опухоли, миеломы, остеопороза.","not": {"1": "Воспаление мягких тканей не разрушает кость.","2": "Пневмония к кости отношения не имеет.","4": "Тромбофлебит нарушает кровоток, но кость не разрушает."}},{"id": "s1-21","set": "s1","n": 21,"q": "КАКИМ ИЗ НАЗВАННЫХ ПРЕДМЕТОВ МОЖНО НЕ ПОЛЬЗОВАТЬСЯ ПРИ ОБСЛЕДОВАНИИ ПОСТРАДАВШЕГО С ПЕРЕЛОМОМ, НЕ СУЗИВ ОБЯЗАТЕЛЬНЫЙ ОБЪЕМ ИССЛЕДОВАНИЯ?","opts": ["Инъекционная игла","Сантиметровая лента","Динамометр","Термометр"],"correct": 3,"why": "Динамометр измеряет силу мышц и для диагностики перелома не требуется — обязательный минимум составляют осмотр, пальпация, измерение длины лентой, термометрия.","not": {"1": "Инъекционная игла нужна для блокады/пункции — лечебно-диагностической манипуляции при переломе.","2": "Сантиметровая лента — обязательный инструмент (длина, окружность сегмента).","4": "Термометр нужен для оценки общего состояния и местной температуры."}},{"id": "s1-22","set": "s1","n": 22,"q": "СРОК ПОЯВЛЕНИЯ РЕНТГЕНОЛОГИЧЕСКИХ ПРИЗНАКОВ ВТОРИЧНОЙ КОСТНОЙ МОЗОЛИ ПРИ ПЕРЕЛОМЕ ЛУЧЕВОЙ КОСТИ В ТИПИЧНОМ МЕСТЕ И СОХРАНЕНИИ УСЛОВИЙ РЕГЕНЕРАЦИИ СОСТАВЛЯЕТ:","opts": ["20-30 суток","2-3 суток","10-14 суток","60-70 суток"],"correct": 1,"why": "Вторичная (обызвествляющаяся) мозоль становится видимой на рентгене к 3–4-й неделе, то есть примерно к 20–30 суткам.","not": {"2": "2–3 суток — это лишь стадия гематомы и клеточной реакции: рентген-признаков мозоли ещё нет.","3": "10–14 суток — конец мезенхимальной стадии, обызвествления ещё нет.","4": "60–70 суток — это уже зрелая мозоль и начало перестройки, слишком поздно для первых признаков."}},{"id": "s1-23","set": "s1","n": 23,"q": "НАИБОЛЕЕ ЧАСТО В МЕДИЦИНСКОЙ ПРАКТИКЕ ВСТРЕЧАЮТСЯ ПЕРЕЛОМЫ КОСТЕЙ:","opts": ["Черепа","Конечностей","Таза","Позвоночника"],"correct": 2,"why": "Чаще всего травмируются конечности — их больше, они наиболее нагружены и открыты воздействию.","not": {"1": "Переломы черепа встречаются значительно реже.","3": "Таз — редкая локализация.","4": "Позвоночник — редкая локализация."}},{"id": "s1-24","set": "s1","n": 24,"q": "АБСОЛЮТНУЮ ДЛИНУ БЕДРА ИЗМЕРЯЮТ МЕЖДУ:","opts": ["Верхушкой большого вертела и латеральным надмыщелком бедра","Верхушкой большого вертела и латеральным краем б/берцовой кости","Верхней передней остью гребня подвздошной кишки и латеральным надмыщелком бедра","Паховой складкой и медиальным надмыщелком бедра"],"correct": 1,"why": "Абсолютная длина бедра — от верхушки большого вертела до латерального надмыщелка бедра (это собственно длина бедренной кости).","not": {"2": "До латерального края большеберцовой кости измеряют уже другой сегмент — получается длина бедра + голени.","3": "От передней верхней ости измеряют относительную длину (с захватом таза).","4": "Паховая складка и медиальный надмыщелок — точки для относительных измерений, а не для абсолютной длины бедра."}},{"id": "s1-25","set": "s1","n": 25,"q": "АБСОЛЮТНАЯ ДЛИНА ПЛЕЧА – ЭТО РАССТОЯНИЕ МЕЖДУ:","opts": ["Акромиальным отростком и локтевым отростком","Большим бугорком плеча и латеральным надмыщелком","Большим бугорком плеча и локтевым сгибом","Акромиальным отростком и локтевым сгибом"],"correct": 2,"why": "Абсолютная длина плеча — от большого бугорка плечевой кости до латерального надмыщелка.","not": {"1": "Акромион и локтевой отросток — это длина плеча + предплечья (другой сегмент).","3": "Локтевой сгиб — не костная точка, измерения будут неточными.","4": "Акромион и локтевой сгиб — ориентир для относительной длины руки."}},{"id": "s1-26","set": "s1","n": 26,"q": "АБСОЛЮТНАЯ ДЛИНА Б/БЕРЦОВОЙ КОСТИ – ЭТО РАССТОЯНИЕ МЕЖДУ:","opts": ["Нижним краем надколенника и латеральной лодыжкой","Серединой надколенной ямки и пяточной костью","Медиальным краем медиального конца б/берцовой кости и медиальной лодыжкой","Медиальным надмыщелком бедра и медиальной лодыжкой"],"correct": 3,"why": "Абсолютная длина большеберцовой кости — от медиального края её медиального мыщелка до медиальной лодыжки.","not": {"1": "Нижний край надколенника и латеральная лодыжка — точки для измерения голени как сегмента, но не самой большеберцовой кости.","2": "Середина надколенной ямки и пяточная кость захватывают стопу.","4": "Медиальный надмыщелок бедра относится к бедру."}},{"id": "s1-27","set": "s1","n": 27,"q": "ДЛЯ УТОЧНЕНИЯ ВИДА ПЕРЕЛОМА И СМЕЩЕНИЯ ОТЛОМКОВ РЕНТГЕНОГРАФИЮ ПРОВОДЯТ:","opts": ["В прямой проекции","В боковой проекции","В прямой и боковой проекции","Не имеет значения"],"correct": 3,"why": "Смещение, видимое в прямой проекции, может отсутствовать в боковой и наоборот: вид перелома и смещение уточняют только по двум проекциям.","not": {"1": "Только прямая проекция не покажет смещение кпереди/кзади и по оси.","2": "Только боковая проекция не покажет боковое смещение.","4": "Проекция имеет принципиальное значение — «не имеет значения» неверно."}},{"id": "s1-28","set": "s1","n": 28,"q": "ПЕРВИЧНОЕ СМЕЩЕНИЕ ОТЛОМКОВ ЯВЛЯЕТСЯ СЛЕДСТВИЕМ:","opts": ["Действия травмирующей силы","Сокращения мышц, прикрепляющихся к кости","Попыткой больным активных движений","Всего перечисленного"],"correct": 1,"why": "Первичное смещение — это смещение, происшедшее непосредственно в момент травмы от действия травмирующей силы.","not": {"2": "Тяга мышц вызывает вторичное смещение — уже после травмы.","3": "Активные движения больного — причина вторичного смещения.","4": "Не «все перечисленное»: сокращение мышц и движения дают вторичное смещение."}},{"id": "s1-29","set": "s1","n": 29,"q": "ВТОРИЧНОЕ СМЕЩЕНИЕ ПРОИСХОДИТ В СЛЕДСТВИИ","opts": ["Сокращения мышц, прикрепляющихся к этому сегменту","Неполного перелома","Действия травмирующей силы","Всего перечисленного"],"correct": 1,"why": "Вторичное смещение возникает после травмы, главным образом из-за тяги мышц, прикрепляющихся к отломкам (а также при небрежной транспортировке и плохой иммобилизации).","not": {"2": "Неполный перелом сам по себе не смещает отломки.","3": "Действие травмирующей силы — причина первичного смещения.","4": "Не «всего перечисленного»: пункты 2 и 3 к вторичному смещению не относятся."}},{"id": "s1-30","set": "s1","n": 30,"q": "У ПАЦИЕНТА С ПЕРЕЛОМОМ БЕДРА ПУЛЬС 120 УД В МИН., АД = 90/50 ММ РТ. СТ. ЗНАЧЕНИЕ ШОКОВОГО ИНДЕКСА АЛЬГОВЕРА СОСТАВЛЯЕТ:","opts": ["= 1,3","= 0,7","= 2,4","= 1,8"],"correct": 1,"why": "Индекс Альговера = пульс / систолическое АД = 120 / 90 ≈ 1,3.","not": {"2": "0,7 — это норма или лёгкая кровопотеря, а не такая тахикардия с гипотонией.","3": "2,4 получилось бы при пульсе 120 и АД 50.","4": "1,8 — арифметически неверно."}},{"id": "s1-31","set": "s1","n": 31,"q": "ШОКОВЫЙ ИНДЕКС АЛЬГОВЕРА ОПРЕДЕЛЯЕТСЯ ОТНОШЕНИЕМ:","opts": ["Систолического артериального давления к частоте пульса","Частоты пульса к систолическому артериальному давлению","Систолического артериального давления к диастолическому","Частоты пульса к центральному венозному давлению"],"correct": 2,"why": "Шоковый индекс Альговера — отношение частоты пульса к систолическому артериальному давлению; в норме 0,5–0,6.","not": {"1": "Обратное отношение (АД/пульс) — неверно.","3": "АД систолическое/диастолическое — это пульсовое и среднее давление, другой показатель.","4": "Центральное венозное давление к индексу Альговера не входит."}},{"id": "s1-32","set": "s1","n": 32,"q": "СМЕЩЕНИЕ КОСТНЫХ ОТЛОМКОВ НЕ БЫВАЕТ:","opts": ["Угловое","По ширине (диаметру)","Косое","По длине"],"correct": 3,"why": "Смещения бывают угловые, по ширине, по длине и ротационные. «Косое» — это вид линии излома, а не смещение.","not": {"1": "Угловое смещение существует.","2": "Смещение по ширине (диаметру) существует.","4": "Смещение по длине существует."}},{"id": "s1-33","set": "s1","n": 33,"q": "РАЗЛИЧАЮТ ВИДЫ СМЕЩЕНИЯ КОСТНЫХ ОТЛОМКОВ:","opts": ["По длине, по оси","Угловое, по длине","По ширине (диаметру)","Всё верно"],"correct": 4,"why": "Перечислены все основные виды смещения: по длине, по оси (угловое), по ширине — значит, верно всё.","not": {"1": "Ответ неполный — пропущено смещение по ширине.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s1-34","set": "s1","n": 34,"q": "РАЗЛИЧАЮТ СМЕЩЕНИЕ КОСТНЫХ ОТЛОМКОВ:","opts": ["По оси, угловое, по ширине","Косое, продольное","Дистальное, проксимальное, полное, неполное.","Все перечисленные."],"correct": 1,"why": "Корректное перечисление видов смещения: по оси (угловое), по ширине и по длине.","not": {"2": "«Косое» и «продольное» — характеристики линии излома, а не смещения.","3": "Дистальное/проксимальное — не виды смещения; полное/неполное — характеристика перелома.","4": "«Все перечисленные» неверно, так как пункты 2 и 3 содержат ошибки."}},{"id": "s1-35","set": "s1","n": 35,"q": "ПЕРЕЛОМ СЧИТАЮТ ОТКРЫТЫМ, ЕСЛИ:","opts": ["Имеется любая рана на том же сегменте в проекции перелома","Имеется любая рана на соседних областях тела","Только при выстоянии костных отломков в рану","Не наложена асептическая повязка"],"correct": 1,"why": "Открытый перелом — это перелом, при котором рана (любая!) сообщается с зоной перелома, то есть расположена в проекции сломанной кости на том же сегменте.","not": {"2": "Рана в другой области тела не делает перелом открытым.","3": "Выстояние отломка — лишь крайний вариант; открытым перелом считается и при небольшой ране в проекции перелома.","4": "Наличие или отсутствие повязки на классификацию не влияет."}},{"id": "s1-36","set": "s1","n": 36,"q": "ПО ВИДУ ЛИНИИ ИЗЛОМА КОСТИ ПЕРЕЛОМЫ БЫВАЮТ:","opts": ["Поперечные, косые","Продольные, Т-образные","Винтообразные.","Все перечисленные."],"correct": 4,"why": "По линии излома различают поперечные, косые, продольные, винтообразные, Т- и У-образные, оскольчатые и др. — верны все перечисленные.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s1-37","set": "s1","n": 37,"q": "ПО ЛОКАЛИЗАЦИИ В ТРУБЧАТОЙ КОСТИ ПЕРЕЛОМЫ БЫВАЮТ:","opts": ["Продольные, оскольчатые, комбинированные","Полные, неполные","Внутрисуставные, отрывные, оскольчатые","Эпифизарные, диафизарные, метафизарные"],"correct": 4,"why": "По локализации в трубчатой кости переломы делят на эпифизарные, метафизарные и диафизарные.","not": {"1": "Продольные/оскольчатые — это линия излома, а не локализация.","2": "Полные/неполные — степень нарушения целостности.","3": "Внутрисуставные/отрывные/оскольчатые — смешанные характеристики разных классификаций."}},{"id": "s1-38","set": "s1","n": 38,"q": "К МЕСТНЫМ ОСЛОЖНЕНИЯМ ПЕРЕЛОМОВ ОТНОСЯТ:","opts": ["Повреждения, сдавление кровеносных сосудов костными отломками","Травматический шок","Жировую эмболию","Деформацию сегмента"],"correct": 1,"why": "К местным осложнениям относят повреждение и сдавление сосудов отломками (с кровотечением, ишемией, тромбозом).","not": {"2": "Травматический шок — общее осложнение.","3": "Жировая эмболия — общее осложнение.","4": "Деформация — не осложнение, а проявление самого перелома."}},{"id": "s1-39","set": "s1","n": 39,"q": "К МЕСТНЫМ ОСЛОЖНЕНИЯМ ПЕРЕЛОМОВ ОТНОСЯТ:","opts": ["Повреждения нервов костными отломками","Деформацию сегмента","Гематому мягких тканей","Травматический шок"],"correct": 1,"why": "Повреждение нервов отломками — местное осложнение перелома (невропатия, парез, нарушение чувствительности).","not": {"2": "Деформация — проявление перелома, а не осложнение.","3": "Гематома — закономерная составная часть перелома, а не осложнение.","4": "Травматический шок — общее осложнение."}},{"id": "s1-40","set": "s1","n": 40,"q": "У ПАЦИЕНТА ПОСЛЕ ТРАВМЫ ВЫРАЖЕННАЯ ДЕФОРМАЦИЯ ПЛЕЧА НА УРОВНЕ СРЕДНЕЙ ТРЕТИ ДИАФИЗА, РЕЗКОЕ СНИЖЕНИЕ ЧУВСТВИТЕЛЬНОСТИ КОЖИ КИСТИ И ПАЛЬЦЕВ, КОЖА ХОЛОДНАЯ, БЛЕДНАЯ, ПУЛЬСАЦИЯ A. RADIALIS НЕ ОПРЕДЕЛЯЕТСЯ. ВАШ ПРЕДПОЛОЖИТЕЛЬНЫЙ ДИАГНОЗ:","opts": ["Диафизарный перелом плеча со смещением, травма нерва, сдавление a. radialis.","Ушиб плеча, сдавление a. radialis","Перелом плеча, разрыв двуглавой мыщцы плеча","Перелом плеча, повреждение нерва."],"correct": 1,"why": "Деформация диафиза + потеря чувствительности + холодная бледная кожа без пульса на a. radialis = перелом со смещением, повреждение нерва и сдавление плечевой/лучевой артерии.","not": {"2": "Ушиб не даёт деформации диафиза и полного исчезновения пульса.","3": "Разрыв двуглавой мышцы не объясняет исчезновение пульса и чувствительности.","4": "Ответ неполный: помимо нерва, очевидно нарушено и артериальное кровообращение (нет пульса)."}},{"id": "s1-41","set": "s1","n": 41,"q": "ПРИ КАКИХ ПЕРЕЛОМАХ ВЕРОЯТНО РАЗВИТИЕ ЖИРОВОЙ ЭМБОЛИИ?","opts": ["Полный метафизарный перелом со смещением отломков","Неполный перелом","Отрывной перелом апофиза","Перелом пястных костей со смещением"],"correct": 1,"why": "Жировая эмболия возникает, когда при смещении отломков в разорванные вены попадает костный жир — типично для полных метафизарных переломов со смещением (и переломов длинных костей, таза).","not": {"2": "Неполный перелом не даёт массивного повреждения вен и жировых пространств.","3": "Отрывной перелом апофиза — небольшой по объёму повреждения.","4": "Переломы пястных костей практически не дают жировой эмболии."}},{"id": "s1-42","set": "s1","n": 42,"q": "У ПАЦИЕНТА НА РЕНТГЕНОГРАММЕ В ПРЯМОЙ ПРОЕКЦИИ ПЕРЕЛОМ ДИАФИЗА КОСТИ БЕЗ СМЕЩЕНИЯ. НЕОБХОДИМО ДОПОЛНИТЕЛЬНОЕ ИССЛЕДОВАНИЕ:","opts": ["Рентгенография в боковой проекции","Повторная рентгенография в прямой проекции через 10 дней","Рентгенография неповрежденного сегмента для сравнения","Все неверно"],"correct": 1,"why": "Снимок в одной проекции недостаточен: перелом «без смещения» в прямой проекции может иметь смещение в передне-заднем направлении — нужна боковая проекция.","not": {"2": "Повторный снимок через 10 дней нужен для контроля сращения, а не для уточнения смещения сейчас.","3": "Сравнительный снимок здоровой стороны в этой ситуации не обязателен.","4": "«Всё неверно» — неверно."}},{"id": "s1-43","set": "s1","n": 43,"q": "У ПАЦИЕНТА ПОСЛЕ ПРЫЖКА С БОЛЬШОЙ ВЫСОТЫ БОЛЬ В ГРУДНОМ ОТДЕЛЕ ПОЗВОНОЧНИКА, РЕНТГЕНОЛОГИЧЕСКИ – СНИЖЕНИЕ ВЫСОТЫ И КЛИНОВИДНАЯ ДЕФОРМАЦИЯ ТЕЛА TH X ПОЗВОНКА. ВАШ ДИАГНОЗ?","opts": ["Патологический перелом Th X позвонка","Травматический компрессионный перелом тела Th X позвонка.","Остеохондроз позвоночника, корешковый болевой синдром","Ушиб грудного отдела позвоночника"],"correct": 2,"why": "Прыжок с высоты + клиновидная деформация тела позвонка со снижением высоты = травматический компрессионный перелом (механизм — осевое сжатие).","not": {"1": "Патологический перелом возникает на фоне разрушения позвонка (остеопороз, метастаз) — здесь есть явная высотная травма.","3": "Остеохондроз не даёт свежей клиновидной деформации после падения.","4": "Ушиб не сопровождается рентген-картиной компрессии тела позвонка."}},{"id": "s1-44","set": "s1","n": 44,"q": "ПАТОЛОГОАНАТОМИЧЕСКИЕ ИЗМЕНЕНИЯ ПРИ ПЕРЕЛОМАХ В РАННИЕ СРОКИ ЗАКЛЮЧАЮТСЯ В:","opts": ["Нарушении целостности кости","Образовании гематомы в зоне перелома","Развитии асептического воспаления","Все верно."],"correct": 4,"why": "В ранние сроки находят всё вместе: нарушение целостности кости, гематому в зоне перелома и асептическое (реактивное) воспаление.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s1-45","set": "s1","n": 45,"q": "ИСТОЧНИКОМ КОСТНОЙ МОЗОЛИ НЕ ЯВЛЯЕТСЯ:","opts": ["Эндост.","Периост.","Хрящевая ткань.","Прилегающие к кости мягкие ткани"],"correct": 3,"why": "Хрящевая ткань источником костной мозоли не является: мозоль строится из периоста, эндоста, мезенхимальных клеток гаверсовых каналов и прилежащих мягких тканей.","not": {"1": "Эндост — источник (эндостальная часть мозоли).","2": "Периост — главный источник (периостальная часть).","4": "Прилежащие мягкие ткани дают параоссальную часть мозоли."}},{"id": "s1-46","set": "s1","n": 46,"q": "ПРАВИЛО ГОРИНЕВСКОЙ ПРИМЕНИМО ДЛЯ ПЕРЕЛОМОВ КОСТЕЙ:","opts": ["Таза","Бедра","Стопы","Кисти"],"correct": 2,"why": "Правило Гориневской описывает закономерность смещения отломков именно при переломах бедра (чем выше перелом, тем больше смещение кнаружи).","not": {"1": "Для таза закономерность не сформулирована.","3": "Стопа — не тот сегмент.","4": "Кисть — не тот сегмент."}},{"id": "s1-47","set": "s1","n": 47,"q": "В СТРОЕНИИ КОСТНОЙ МОЗОЛИ РАЗЛИЧАЮТ СЛОИ (ВЫБРАТЬ НЕВЕРНОЕ)","opts": ["Параоссальный","Периостальный","Интраоссальный","Интермедиарный"],"correct": 3,"why": "Слои мозоли — периостальный, эндостальный, интермедиарный и параоссальный. «Интраоссальный» — неверное название.","not": {"1": "Параоссальный слой существует.","2": "Периостальный слой существует.","4": "Интермедиарный слой существует."}},{"id": "s1-48","set": "s1","n": 48,"q": "В СТРОЕНИИ КОСТНОЙ МОЗОЛИ РАЗЛИЧАЮТ СЛОИ:","opts": ["Периостальный, параоссальный","Интермедиарный","Эндостальный","Все верно"],"correct": 4,"why": "Верны все перечисленные слои: периостальный, параоссальный, интермедиарный и эндостальный.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s1-49","set": "s1","n": 49,"q": "В СТРОЕНИИ КОСТНОЙ МОЗОЛИ РАЗЛИЧАЮТ СЛОИ:","opts": ["Интраоссальный, параостеоидный","Экстрамедиарный, параостеоидный","Все неверно","Верны 1 и 2"],"correct": 3,"why": "Терминов «интраоссальный», «параостеоидный», «экстрамедиарный» в описании слоёв мозоли нет — значит, неверны оба варианта.","not": {"1": "Такого названия слоя не существует.","2": "Такого названия слоя не существует.","4": "Оба первых варианта неверны, поэтому «верны 1 и 2» не подходит."}},{"id": "s1-50","set": "s1","n": 50,"q": "ПЕРВИЧНОЕ ЗАЖИВЛЕНИЕ ПЕРЕЛОМОВ ЧЕРЕЗ ОССИФИКАЦИЮ ПРОИСХОДИТ ПРИ УСЛОВИИ:","opts": ["Минимального повреждения костной ткани","Максимальных сближения и фиксации отломков","Отсутствии интерпозиции мягких тканей","Все перечисленное верно"],"correct": 4,"why": "Первичное заживление требует одновременно: минимальной травматизации тканей, точного сопоставления и прочной фиксации отломков и отсутствия интерпозиции мягких тканей.","not": {"1": "Только этого условия недостаточно.","2": "Только этого условия недостаточно.","3": "Только этого условия недостаточно."}},{"id": "s1-51","set": "s1","n": 51,"q": "ПЕРКУССИЮ КОСТИ - ПОКОЛАЧИВАНИЕ СЕГМЕНТА С ОСЕВОЙ НАГРУЗКОЙ ПРОВОДЯТ ДЛЯ УТОЧНЕНИЯ ЛОКАЛИЗАЦИИ ПЕРЕЛОМА ПРИ:","opts": ["Любых переломах","Подозрении на перелом и отсутствии абсолютных признаков","Открытых переломах","Подозрении на переломо-вывих"],"correct": 2,"why": "Поколачивание по оси (перкуссию) применяют, когда есть подозрение на перелом, но нет достоверных признаков — чтобы уточнить локализацию боли.","not": {"1": "При «любых» переломах проба не нужна и вредна: она усиливает боль и может сместить отломки.","3": "При открытых переломах диагноз очевиден, а манипуляция опасна.","4": "При переломо-вывихе нужны рентген и осторожность, а не перкуссия."}},{"id": "s1-52","set": "s1","n": 52,"q": "АРХИТЕКТУРНАЯ ПЕРЕСТРОЙКА КОСТНОЙ МОЗОЛИ – ЭТО:","opts": ["Восстановление в зоне вторичной костной мозоли анатомической структуры кости, близкой к нормальной","Минерализация костной мозоли","Образование вторичной костной мозоли","Замедление консолидации, осложнение заживления"],"correct": 1,"why": "Архитектурная перестройка — заключительная стадия: кость восстанавливает нормальное строение, близкое к исходному, «лишняя» мозоль рассасывается.","not": {"2": "Минерализация — это предыдущая стадия (образование вторичной мозоли).","3": "Образование вторичной мозоли — отдельная стадия, а не перестройка.","4": "Замедление консолидации — осложнение, а не стадия."}},{"id": "s1-53","set": "s1","n": 53,"q": "КАКОЙ МЕХАНИЗМ ПОВРЕЖДЕНИЯ ХАРАКТЕРЕН ТОЛЬКО ДЛЯ ПАТОЛОГИЧЕСКОГО ПЕРЕЛОМА:","opts": ["Падение с высоты","Лёгкий удар о твердый предмет","Падение на вираже при беге на коньках","Наезд транспортного средства"],"correct": 2,"why": "Патологический перелом возникает от незначительного воздействия — лёгкого удара, из-за того что кость уже разрушена процессом.","not": {"1": "Падение с высоты — сильная травма, дающая обычный травматический перелом.","3": "Падение на вираже — ротационный механизм, типичный для травматического перелома.","4": "Наезд транспорта — высокоэнергетическая травма."}},{"id": "s1-54","set": "s1","n": 54,"q": "КАКОГО СОЧЕТАНИЯ СИМПТОМОВ ДОСТАТОЧНО ДЛЯ УСТАНОВЛЕНИЯ ДИАГНОЗА ПЕРЕЛОМА КОСТИ?","opts": ["Крепитация отломков и отек мягких тканей","Отек и болезненность мягких тканей","Местная гиперемия и отек мягких тканей","Болезненность и местная гиперемия"],"correct": 1,"why": "Для диагноза достаточно достоверного признака, а крепитация отломков — как раз достоверный признак перелома.","not": {"2": "Отёк и болезненность — только относительные признаки.","3": "Гиперемия и отёк — относительные признаки.","4": "Болезненность и гиперемия — относительные признаки."}},{"id": "s1-55","set": "s1","n": 55,"q": "НА РЕНТГЕНОГРАММЕ БЕДРА В ПРЯМОЙ ПРОЕКЦИИ ОТЛОМКИ БЕЗ СМЕЩЕНИЯ. НУЖНА ЛИ РЕНТГЕНОГРАФИЯ В БОКОВОЙ ПРОЕКЦИИ?","opts": ["Не нужна","Во всех случаях","Только при подозрении на переломо-вывих бедра","При подозрении на патологический перелом"],"correct": 2,"why": "Боковая проекция нужна во всех случаях: без неё нельзя оценить смещение кпереди/кзади и по оси, а значит, нельзя выбрать тактику.","not": {"1": "«Не нужна» — неверно.","3": "Не только при переломо-вывихе.","4": "Не только при патологическом переломе."}},{"id": "s1-56","set": "s1","n": 56,"q": "МИНИМАЛЬНЫМ ИССЛЕДОВАНИЕМ ФУНКЦИИ СТОПЫ, ОБЯЗАТЕЛЬНЫМ ПРИ ПЕРЕЛОМАХ БЕДРА И ГОЛЕНИ ЯВЛЯЕТСЯ:","opts": ["Капилляроскопия ногтевого ложа","Активное разгибание и сгибание пальцев стопы","Пассивное разгибание и сгибание пальцев стопы","Динамометрия"],"correct": 2,"why": "Минимальный обязательный тест при переломах бедра и голени — активное сгибание и разгибание пальцев стопы (контроль нервов и кровообращения).","not": {"1": "Капилляроскопия — дополнительный метод.","3": "Пассивные движения не отражают сохранность активной иннервации.","4": "Динамометрия при свежем переломе не применяется."}},{"id": "s1-57","set": "s1","n": 57,"q": "ВСЕГДА ЛИ ОБЯЗАТЕЛЬНА РЕНТГЕНОГРАФИЯ ПРИ ДОСТОВЕРНЫХ КЛИНИЧЕСКИХ СИМПТОМАХ ПЕРЕЛОМА?","opts": ["Всегда обязательна","При определенных локализациях перелома","При подозрении на осложненный перелом","При переломах эпифизов"],"correct": 1,"why": "Рентгенография обязательна всегда: клинические признаки не дают информации о виде перелома и степени смещения.","not": {"2": "Не только при отдельных локализациях.","3": "Не только при подозрении на осложнённый перелом.","4": "Не только при эпифизарных переломах."}},{"id": "s1-58","set": "s1","n": 58,"q": "КАКОЙ СИМПТОМ АБСОЛЮТНО ДОСТОВЕРЕН ПРИ ДИАФИЗАРНОМ ПЕРЕЛОМЕ?","opts": ["Местная гипертермия","Патологическая подвижность","Местный отек","Локальная болезненность"],"correct": 2,"why": "Патологическая подвижность на уровне диафиза — абсолютно достоверный признак перелома.","not": {"1": "Местная гипертермия — признак воспаления.","3": "Отёк — относительный признак.","4": "Локальная болезненность — относительный признак."}},{"id": "s1-59","set": "s1","n": 59,"q": "КАКОЙ ВИД ПЕРЕЛОМА РЕДКО ВСТРЕЧАЕТСЯ У ДЕТЕЙ?","opts": ["Оскольчатый перелом диафиза кости","Эпифизиолиз","Поднадкостничный перелом диафиза кости","Косой перелом диафиза кости"],"correct": 1,"why": "Оскольчатый перелом диафиза у детей практически не встречается: эластичная надкостница удерживает отломки, чаще бывают поднадкостничные переломы и эпифизиолизы.","not": {"2": "Эпифизиолиз — типичный детский перелом.","3": "Поднадкостничный перелом — типичный детский перелом.","4": "Косой перелом диафиза у детей возможен."}},{"id": "s1-60","set": "s1","n": 60,"q": "У ПАЦИЕНТА ПОСЛЕ ТРАВМЫ ПЛЕЧА ПРИПУХЛОСТЬ, РЕЗКИЕ БОЛИ В НИЖНЕЙ ТРЕТИ ПЛЕЧА, ИРРАДИИРУЮЩИЕ В КИСТЬ; РЕЗКОЕ ОГРАНИЧЕНИЕ ФУНКЦИИ КОНЕЧНОСТИ, В Т.Ч. ТЫЛЬНОГО СГИБАНИЯ КИСТИ. КАКОЕ ПОВРЕЖДЕНИЕ ВЕРОЯТНО?","opts": ["Ушиб плеча + ушиб кисти","Перелом плеча + перелом костей кисти","Перелом плеча + повреждение лучевого нерва","Перелом плеча + повреждение срединного нерва"],"correct": 3,"why": "Тыльное сгибание кисти обеспечивает лучевой нерв; его повреждение при переломе плеча в нижней трети (спиральный желоб) даёт «свисающую кисть» и боли с иррадиацией в кисть.","not": {"1": "Ушиб не объясняет утрату тыльного сгибания.","2": "Перелом костей кисти не даёт выпадения функции лучевого нерва на плече.","4": "Срединный нерв отвечает за сгибание пальцев и чувствительность ладони, а не за тыльное сгибание кисти."}},{"id": "s1-61","set": "s1","n": 61,"q": "У БОЛЬНОГО ПАТОЛОГИЧЕСКАЯ ПОДВИЖНОСТЬ НА УРОВНЕ ДИАФИЗА БЕДРА, БЛЕДНОСТЬ КОЖНЫХ ПОКРОВОВ, ТАХИКАРДИЯ 110 В ОДНУ МИНУТУ, АД 90/60 ММ РТ. СТ.; ЗАТОРМОЖЕН. ВАШ ДИАГНОЗ:","opts": ["Закрытый перелом бедра, осложненный травматическим шоком в эректильной фазе","Закрытый перелом бедра, артериальная гипотония","Закрытый перелом бедра, осложненный травматическим шоком в торпидной фазе","Ушиб бедра, коллапс"],"correct": 3,"why": "Патологическая подвижность + бледность + тахикардия 110 + АД 90/60 + заторможенность = перелом бедра, осложнённый травматическим шоком в торпидной (заторможенной) фазе.","not": {"1": "Эректильная фаза — это возбуждение, двигательное беспокойство, а не заторможенность.","2": "Артериальная гипотония — лишь симптом; не указан шок, который здесь очевиден.","4": "Ушиб бедра не даёт патологической подвижности на уровне диафиза."}},{"id": "s1-62","set": "s1","n": 62,"q": "У ПОСТРАДАВШЕГО ПОСЛЕ ТРАВМЫ ПОЯВИЛИСЬ БОЛЕЗНЕННОСТЬ Н/3 ПРЕДПЛЕЧЬЯ И ЕГО ШТЫКООБРАЗНАЯ ДЕФОРМАЦИЯ. НАИБОЛЕЕ ВЕРОЯТНЫЙ ДИАГНОЗ:","opts": ["Перелом лучевой кости в типичном месте","Подозрение на вывих костей предплечья","Ушиб предплечья","Воспалительный инфильтрат области предплечья"],"correct": 1,"why": "Штыкообразная деформация нижней трети предплечья + локальная болезненность = перелом лучевой кости в типичном месте (дистальный метаэпифиз).","not": {"2": "Вывих предплечья даёт деформацию в локтевом суставе и пружинящее сопротивление, а не штык в н/3.","3": "Ушиб не даёт штыкообразной деформации.","4": "Инфильтрат не появляется сразу после травмы и не даёт «штыка»."}},{"id": "s1-63","set": "s1","n": 63,"q": "МОЖНО ЛИ СНИМАТЬ ШИНУ ТРАНСПОРТНОЙ ИММОБИЛИЗАЦИИ ПРИ ВЫПОЛНЕНИИ РЕНТГЕНОГРАФИИ?","opts": ["При выраженной деформации сегмента","Нет","Если она влияет на качество рентгенограммы","Если она мешает пострадавшему"],"correct": 2,"why": "Шину при рентгенографии не снимают — риск вторичного смещения и усиления кровотечения перевешивает неудобства снимка.","not": {"1": "Даже при деформации снимать шину нельзя.","3": "Даже если «влияет на качество» — снимок делают сквозь шину или меняют укладку.","4": "Неудобство пострадавшего — не основание нарушать иммобилизацию."}},{"id": "s1-64","set": "s1","n": 64,"q": "К НАИБОЛЕЕ ОПАСНЫМ ОСЛОЖНЕНИЯМ ПЕРЕЛОМОВ ОТНОСЯТ:","opts": ["Травматический шок","Кровотечение","Жировую эмболию","Все перечисленное"],"correct": 4,"why": "К наиболее опасным относят все перечисленные: травматический шок, кровотечение и жировую эмболию.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s1-65","set": "s1","n": 65,"q": "КАКОЙ ИЗ МЕСТНЫХ ПРИЗНАКОВ ПЕРЕЛОМА УСТАНАВЛИВАЮТ В ОБЯЗАТЕЛЬНОМ ПОРЯДКЕ?","opts": ["Крепитацию отломков","Патологическую подвижность","Локальную болезненность","Все перечисленное"],"correct": 3,"why": "В обязательном порядке устанавливают локальную болезненность — она безопасна и всегда есть при переломе. Патологическую подвижность и крепитацию специально не вызывают.","not": {"1": "Крепитацию специально не вызывают — это опасно дополнительной травмой.","2": "Патологическую подвижность специально не вызывают.","4": "«Все перечисленное» неверно именно из-за пунктов 1 и 2."}},{"id": "s1-66","set": "s1","n": 66,"q": "КАКОЙ ПЕРЕЛОМ НЕ ЯВЛЯЕТСЯ ОСЛОЖНЕННЫМ?","opts": ["Закрытый перелом диафиза б/ берцовой кости с образованием гематомы","Закрытый перелом б/ берцовой кости с повреждением большеберцовой артерии","Закрытый перелом ребра с повреждением легкого","Закрытый перелом диафиза плечевой кости с повреждением лучевого нерва"],"correct": 1,"why": "Образование гематомы — закономерная составная часть любого перелома, а не осложнение.","not": {"2": "Повреждение большеберцовой артерии — осложнённый перелом.","3": "Повреждение лёгкого отломком ребра — осложнённый перелом.","4": "Повреждение лучевого нерва — осложнённый перелом."}},{"id": "s1-67","set": "s1","n": 67,"q": "ОГНЕСТРЕЛЬНЫЕ ПЕРЕЛОМЫ ЯВЛЯЮТСЯ:","opts": ["Патологическими","Неосложненными","Закрытыми","Открытыми"],"correct": 4,"why": "Огнестрельный перелом всегда открытый: раневой канал сообщается с зоной перелома.","not": {"1": "Патологическим он не является — травма есть.","2": "Он всегда осложнённый (инфицированный).","3": "«Закрытым» — неверно."}},{"id": "s1-68","set": "s1","n": 68,"q": "ЖИРОВОЙ ЭМБОЛИИ ПОСЛЕ ПЕРЕЛОМА СПОСОБСТВУЕТ:","opts": ["Плохая иммобилизация","Преждевременное снятие транспортной иммобилизации","Грубые манипуляции с поврежденным сегментом, в т.ч. при перекладывании пострадавшего","Все перечисленное"],"correct": 4,"why": "Жировой эмболии способствует всё перечисленное: плохая иммобилизация, раннее снятие шины и грубые манипуляции с сегментом «выдавливают» жир в венозное русло.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s1-69","set": "s1","n": 69,"q": "К РАННИМ ОСЛОЖНЕНИЯМ ПЕРЕЛОМОВ ОТНОСЯТ:","opts": ["Повреждение отломками внутренних органов","Жировую эмболию, травматический шок","Повреждение отломками сосудов, нервов","Все перечисленное"],"correct": 4,"why": "К ранним осложнениям относят все перечисленные: повреждение отломками органов, сосудов и нервов, жировую эмболию и травматический шок.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s1-70","set": "s1","n": 70,"q": "ПО ЛИНИИ ИЗЛОМА РАЗЛИЧАЮТ ПЕРЕЛОМЫ (ВЫБРАТЬ ПУНКТ, ГДЕ ВСЕ ПЕРЕЧИСЛЕННОЕ ВЕРНО):","opts": ["Продольные, поперечные, внутрисуставные, диафизарные","Винтообразные, косые, поперечные","Угловые, осевые, поперечные","Внутрисуставные, открытые, винтообразные"],"correct": 2,"why": "По линии излома верно перечислены винтообразные, косые и поперечные переломы.","not": {"1": "Внутрисуставные и диафизарные — это локализация, а не линия излома.","3": "Угловые и осевые — виды смещения.","4": "Открытые — характеристика связи с внешней средой."}},{"id": "s1-71","set": "s1","n": 71,"q": "СИМПТОМ ЛОКАЛЬНОЙ БОЛЕЗНЕННОСТИ ЭТО:","opts": ["Достоверный признак перелома","Достоверный признак разрыва мышц и сухожилий","Вероятный признак перелома","Все верно"],"correct": 3,"why": "Локальная болезненность — вероятный (относительный) признак: она бывает и при ушибе, поэтому лишь позволяет заподозрить перелом.","not": {"1": "Достоверный признак — крепитация и патологическая подвижность.","2": "Признак разрыва мышц и сухожилий — дефект, западение, утрата функции, а не костная болезненность.","4": "«Всё верно» не подходит."}},{"id": "s1-72","set": "s1","n": 72,"q": "КОСТНАЯ МОЗОЛЬ ФОРМИРУЕТСЯ ИЗ ИСТОЧНИКОВ:","opts": ["Всех, перечисленных ниже","Периоста","Эндоста","Мезенхимальных элементов гаверсовых каналов"],"correct": 1,"why": "Костная мозоль формируется из всех перечисленных источников: периоста, эндоста и мезенхимальных элементов гаверсовых каналов.","not": {"2": "Ответ неполный.","3": "Ответ неполный.","4": "Ответ неполный."}},{"id": "s1-73","set": "s1","n": 73,"q": "СРАЩЕНИЕ ОТЛОМКОВ В КОРОТКИЕ СРОКИ ПО ТИПУ ПЕРВИЧНОГО НАТЯЖЕНИЯ ВОЗМОЖНО ПРИ УСЛОВИЯХ:","opts": ["Точного сопоставление отломков по линии излома","Создания полной неподвижности отломков","Сохранения репарационной способности костной ткани поврежденного сегмента","Соблюдения всех названных условий 9."],"correct": 4,"why": "Первичное (по типу первичного натяжения) сращение требует одновременного соблюдения всех трёх условий: точное сопоставление, полная неподвижность и сохранная репаративная способность.","not": {"1": "Только этого условия недостаточно.","2": "Только этого условия недостаточно.","3": "Только этого условия недостаточно."}},{"id": "s2-1","set": "s2","n": 1,"q": "ОКАЗАНИЕ ПОМОЩИ, ПРИ ОТКРЫТОМ ПЕРЕЛОМЕ С КРОВОТЕЧЕНИЕМ ИЗ АРТЕРИИ НАЧИНАЕТСЯ С","opts": ["иммобилизации конечности","наложения артериального жгута на конечность выше уровня перелома","наложения повязки на рану конечности","проведения противошоковой терапии"],"correct": 2,"why": "При открытом переломе с артериальным кровотечением первым делом останавливают кровотечение — накладывают жгут выше раны, иначе пострадавший погибнет от кровопотери.","not": {"1": "Иммобилизация — следующий этап, после остановки кровотечения.","3": "Повязка накладывается после остановки кровотечения (или одновременно с давящей повязкой при венозном кровотечении).","4": "Противошоковая терапия идёт параллельно, но начинают с остановки кровотечения."}},{"id": "s2-2","set": "s2","n": 2,"q": "ТРАНСПОРТНУЮ ИММОБИЛИЗАЦИЮ НА ДОГОСПИТАЛЬНОМ ЭТАПЕ ПРИ ПЕРЕЛОМЕ ПЛЕЧА ОСУЩЕСТВЛЯЮТ","opts": ["шиной Дитерихса","гипсовой повязкой","шиной Крамера","шиной Беллера"],"correct": 3,"why": "Для транспортной иммобилизации плеча используют лестничную шину Крамера: она захватывает лучезапястный, локтевой и плечевой суставы.","not": {"1": "Шина Дитерихса — для бедра.","2": "Гипсовая повязка на догоспитальном этапе не накладывается.","4": "Шина Беллера — стационарная (для скелетного вытяжения), не транспортная."}},{"id": "s2-3","set": "s2","n": 3,"q": "РЕПОЗИЦИЯ ОТЛОМКОВ МОЖЕТ БЫТЬ","opts": ["одномоментной, постепенной","достигнута скелетным вытяжением","открытой, закрытой","всё перечисленное верно"],"correct": 4,"why": "Репозиция может быть одномоментной и постепенной, закрытой и открытой, достигаться скелетным вытяжением — верно всё.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s2-4","set": "s2","n": 4,"q": "ПРИНЦИП РЕПОЗИЦИИ ЗАКЛЮЧАЕТСЯ В","opts": ["вытяжении конечности за периферический отломок по оси центрального","вытяжении конечности за центральный отломок по оси периферического","выпрямлении конечности при угловой деформации","сопоставлении костных отломков"],"correct": 1,"why": "Принцип репозиции: фиксируют центральный (проксимальный) отломок и вытягивают за периферический по оси центрального.","not": {"2": "Наоборот: тянуть нужно за периферический отломок.","3": "Выпрямление устраняет только угловое смещение, но не является принципом репозиции.","4": "«Сопоставление отломков» — это цель, а не механизм (принцип) её достижения."}},{"id": "s2-5","set": "s2","n": 5,"q": "АБСОЛЮТНЫМ ПОКАЗАНИЕМ К ОПЕРАТИВНОМУ ЛЕЧЕНИЮ ПЕРЕЛОМОВ ЯВЛЯЮТСЯ","opts": ["поперечные переломы без смещения","вколоченные переломы","отрывные переломы","косые переломы"],"correct": 3,"why": "Отрывные переломы — абсолютное показание к операции: только фиксация возвращает мышце точку опоры и функцию.","not": {"1": "Поперечные переломы без смещения лечат консервативно.","2": "Вколоченные переломы консервативны (они стабильны).","4": "Косые переломы без осложнений — относительное показание."}},{"id": "s2-6","set": "s2","n": 6,"q": "ПРИ ОТКРЫТОМ ПЕРЕЛОМЕ НАКЛАДЫВАЮТ ПОВЯЗКУ","opts": ["давящую","окклюзионную","самоклеющуюся","асептическую"],"correct": 4,"why": "На рану при открытом переломе накладывают асептическую повязку — она предупреждает дополнительное инфицирование.","not": {"1": "Давящая повязка — способ остановки венозного кровотечения, а не «повязка при открытом переломе» вообще.","2": "Окклюзионная — при открытом пневмотораксе.","3": "Самоклеющаяся — не медицинское понятие для этой ситуации."}},{"id": "s2-7","set": "s2","n": 7,"q": "ТРАНСПОРТНАЯ ИММОБИЛИЗАЦИЯ ОБЕСПЕЧИВАЕТ","opts": ["профилактику травматического шока","репозицию отломков","асептику раны при открытых переломах","остановку кровотечения"],"correct": 1,"why": "Транспортная иммобилизация предупреждает смещение отломков и дополнительное повреждение тканей — то есть профилактирует шок, раннее вторичное кровотечение и жировую эмболию.","not": {"2": "Иммобилизация не репонирует отломки — она лишь фиксирует положение.","3": "Асептику обеспечивает повязка, а не шина.","4": "Останавливает кровотечение жгут/давящая повязка."}},{"id": "s2-8","set": "s2","n": 8,"q": "ОСНОВНАЯ ЗАДАЧА ПРИ ЛЕЧЕНИИ БОЛЬНОГО С ПЕРЕЛОМОМ","opts": ["устранить болевой фактор","сохранить жизнь","обеспечить покой","определить порядок лечения"],"correct": 2,"why": "Главная задача — сохранить жизнь: сначала борьба с шоком, кровотечением и повреждениями органов, потом окончательное лечение перелома.","not": {"1": "Устранение боли — важный, но не главный приоритет.","3": "Покой — лишь компонент лечения.","4": "Определение порядка лечения — организационный момент, а не задача."}},{"id": "s2-9","set": "s2","n": 9,"q": "ПОКАЗАНИЕМ ДЛЯ НАЛОЖЕНИЯ СКЕЛЕТНОГО ВЫТЯЖЕНИЯ ЯВЛЯЮТСЯ","opts": ["поперечные переломы бедра","косые диафизарные переломы","вколоченные переломы","интерпозиция мягких тканей"],"correct": 2,"why": "Скелетное вытяжение показано при косых (и винтообразных) диафизарных переломах — нестабильных, которые постепенно репонируются тягой.","not": {"1": "Поперечные переломы бедра малосклонны к репозиции вытяжением, для них чаще нужен остеосинтез.","3": "Вколоченные переломы не требуют вытяжения.","4": "Интерпозиция мягких тканей — показание к операции, вытяжение её не устранит."}},{"id": "s2-10","set": "s2","n": 10,"q": "СПИЦУ ДЛЯ СКЕЛЕТНОГО ВЫТЯЖЕНИЯ ПРИ КОСОМ ПЕРЕЛОМЕ ДИАФИЗА БЕДРА ПРОВОДЯТ ЧЕРЕЗ","opts": ["большой вертел","диафиз бедра ниже уровня перелома","бугристость большеберцовой кости","надколенник"],"correct": 3,"why": "При переломе диафиза бедра спицу проводят через бугристость большеберцовой кости (дистальнее перелома, в типичной точке).","not": {"1": "Большой вертел — точка для других целей (например, для остеосинтеза), при вытяжении не используется.","2": "Проведение спицы в диафиз ниже перелома технически опасно и не применяется.","4": "Через надколенник спицу не проводят — это разрушит сустав."}},{"id": "s2-11","set": "s2","n": 11,"q": "ПРИ БЛОКАДЕ ОБЛАСТИ ПЕРЕЛОМА АНЕСТЕТИК ВВОДЯТ","opts": ["в мышечный футляр","в гематому в области перелома","периневрально","в ближайшую вену"],"correct": 2,"why": "При блокаде места перелома анестетик вводят в гематому: попадание иглы в неё подтверждается появлением крови с капельками жира в шприце.","not": {"1": "В мышечный футляр вводят при футлярной блокаде, а не при блокаде области перелома.","3": "Периневрально — при проводниковой анестезии.","4": "В вену анестетик при блокаде не вводят."}},{"id": "s2-12","set": "s2","n": 12,"q": "СЕРКЛЯЖНЫЙ ШОВ НАКЛАДЫВАЕТСЯ С ПОМОЩЬЮ","opts": ["капроновых нитей","металлических пластин","проволоки из нержавеющей стали","специального аппарата"],"correct": 3,"why": "Серкляжный шов (циркулярное стягивание отломков) выполняют проволокой из нержавеющей стали, реже — прочной синтетической нитью.","not": {"1": "Капрон недостаточно жёсткий для костного шва.","2": "Металлические пластины — это накостный остеосинтез, а не серкляж.","4": "Специального аппарата для серкляжа нет."}},{"id": "s2-13","set": "s2","n": 13,"q": "К ОСЛОЖНЕНИЯМ ЗАЖИВЛЕНИЯ ПЕРЕЛОМОВ ОТНОСЯТ","opts": ["гипотрофию мышц","ложный сустав","тугоподвижность в суставах","все вышеперечисленное"],"correct": 4,"why": "К осложнениям заживления относят всё перечисленное: гипотрофию мышц, ложный сустав и тугоподвижность в суставах.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s2-14","set": "s2","n": 14,"q": "РЕНТГЕНОЛОГИЧЕСКИЙ ПРИЗНАК ЛОЖНОГО СУСТАВА","opts": ["отсутствие признаков консолидации и остеопроз костных отломков","остеопроз костных отломков и недостаточная репозиция","остеосклероз костных отломков и избыточная костная мозоль","наличие щели между отломками и замыкательных пластинок"],"correct": 4,"why": "Рентген-признак ложного сустава: сохраняющаяся щель между отломками и замыкательные пластинки (заращение костномозгового канала).","not": {"1": "Остеопороз и отсутствие консолидации бывают и при замедленной консолидации, без замыкательных пластинок.","2": "Остеопороз + недостаточная репозиция — не специфично.","3": "Остеосклероз и избыточная мозоль бывают при неправильном сращении."}},{"id": "s2-15","set": "s2","n": 15,"q": "ПРАВИЛО ГОРИНЕВСКОЙ УТВЕРЖДАЕТ","opts": ["чем ниже уровень перелома на бедре, тем медиальнее смещается дистальный отломок","чем выше уровень перелома на бедре, тем латеральнее смещается центральный отломок","чем выше уровень перелома на бедре, тем латеральнее смещается дистальный отломок","смещение костных отломков на бедре не зависит от уровня перелома"],"correct": 3,"why": "По правилу Гориневской смещение тем выраженнее, чем выше уровень перелома бедра: центральный отломок уходит кнаружи (тяга ягодичных мышц), дистальный — кнутри, формируется «галифе».","not": {"1": "Направление зависимости обратное: правило говорит о высоких переломах.","2": "Кнаружи смещается центральный отломок — этот вариант почти верен по смыслу, но в лекции акцент на дистальном отломке и отведении конечности; ключ теста — 3.","4": "Зависимость от уровня перелома есть, поэтому «не зависит» неверно."}},{"id": "s2-16","set": "s2","n": 16,"q": "ПРИНЦИП ФУНКЦИОНАЛЬНОГО ЛЕЧЕНИЯ ЗАКЛЮЧАЕТСЯ В","opts": ["ранней функции и поздней нагрузке","ранней активизации больного","репозиции и ранней активизации больного","фиксации и стимуляции консолидации"],"correct": 1,"why": "Функциональное лечение по Беллеру — «ранняя функция и поздняя нагрузка»: движения начинают рано, а осевую нагрузку дают после формирования мозоли.","not": {"2": "Ранняя активизация — следствие, но не суть принципа.","3": "Репозиция — другой принцип (первый).","4": "Фиксация — второй принцип, стимуляция — дополнение."}},{"id": "s2-17","set": "s2","n": 17,"q": "ШИНУ ДИТЕРИХСА ИСПОЛЬЗУЮТ ДЛЯ ТРАПНСПОРТНОЙ ИММОБИЛИЗАЦИИ ПРИ ПЕРЕЛОМАХ","opts": ["плеча","предплечья","бедра","голени"],"correct": 3,"why": "Шина Дитерихса — транспортная шина для бедра: она захватывает стопу, голень, бедро и создаёт вытяжение по оси.","not": {"1": "Для плеча — шина Крамера.","2": "Для предплечья — шина Крамера.","4": "Для голени используют шину Крамера или пневматическую шину."}},{"id": "s2-18","set": "s2","n": 18,"q": "НОВОКАИНОВАЯ БЛОКАДА ОБЛАСТИ ПЕРЕЛОМА ПРОВОДИТСЯ","opts": ["в машине скорой помощи, фельдшером","на месте происшествия, врачом","медсестрой в приемном покое","в перевязочной или операционной, хирургом"],"correct": 4,"why": "Новокаиновую блокаду выполняет врач в перевязочной или операционной — только там можно соблюсти правила асептики.","not": {"1": "Фельдшер в машине скорой — не место и не исполнитель для блокады.","2": "На месте происшествия местную анестезию не применяют из-за невозможности асептики.","3": "Медсестра в приёмном покое блокаду не выполняет."}},{"id": "s2-19","set": "s2","n": 19,"q": "МЕТАЛЛИЧЕСКИЕ КОНСТРУКЦИИ, ИСПОЛЬЗУЕМЫЕ ДЛЯ ОСТЕОСИНТЕЗА, УДАЛЯЮТ","opts": ["после формирования первичной костной мозоли","не удаляют","удаляют после сращения перелома, через 6-12 месяцев","удаляют по желанию пациента"],"correct": 3,"why": "Металлоконструкции удаляют после сращения перелома, не ранее 6–12 месяцев.","not": {"1": "После первичной мозоли сращение ещё не наступило — удалять нельзя.","2": "«Не удаляют» — неверно (хотя есть исключения).","4": "Удаление — не по желанию, а по медицинским показаниям и срокам."}},{"id": "s2-20","set": "s2","n": 20,"q": "ОКОНЧАТАЯ ГИПСОВАЯ ПОВЯЗКА ИСПОЛЬЗУЕТСЯ","opts": ["при закрытых переломах","при переломах со смещением","при наложении скелетного вытяжения","при открытых переломах"],"correct": 4,"why": "Окончатая (с «окном») гипсовая повязка применяется при открытых переломах — через окно проводят перевязки раны.","not": {"1": "При закрытых переломах окно не нужно.","2": "При переломах со смещением используют лонгетно-циркулярные повязки.","3": "При скелетном вытяжении гипс вообще не накладывают."}},{"id": "s2-21","set": "s2","n": 21,"q": "ПЕРВИЧНАЯ ХИРУРГИЧЕСКАЯ ОБРАБОТКА РАНЫ ПРИ ОТКРЫТОМ ПЕРЕЛОМЕ ПРОВОДИТСЯ","opts": ["на месте травмы","в машине скорой помощи","в приемном покое","в подготовленной операционной"],"correct": 4,"why": "Первичную хирургическую обработку раны при открытом переломе проводят только в подготовленной операционной — это полноценная операция.","not": {"1": "На месте травмы ПХО невозможна.","2": "В машине скорой помощи — тем более.","3": "Приёмный покой не является операционной."}},{"id": "s2-22","set": "s2","n": 22,"q": "У больного с консолидированным переломом большеберцовой кости – гипотрофия икроножных мышц, ограничение объема движений в голеностопном суставе, отек стопы. ЭТИ ИЗМЕНЕНИЯТРАКТУЮТСЯ КАК","opts": ["осложнение перелома, требующее специализированного лечения","самостоятельная патология, требующая обследования у травматолога","остаточные явления перелома, требующие реабилитационного лечения","проявление сопутствующих заболеваний, требующее обследования"],"correct": 3,"why": "Гипотрофия мышц, ограничение движений и отёк после состоявшегося сращения — остаточные явления, их лечат реабилитацией (ЛФК, массаж, физиотерапия).","not": {"1": "Это не осложнение, требующее специализированного лечения: перелом консолидирован.","2": "Это не самостоятельная патология.","4": "Это не проявление сопутствующих заболеваний."}},{"id": "s2-23","set": "s2","n": 23,"q": "ИНТРАМЕДУЛЛЯРНЫЙ ОСТЕОСИНТЕЗ СРОК ЗАЖИВЛЕНИЯ ПЕРЕЛОМА","opts": ["не изменяет","замедляет","ускоряет","в ранние сроки ускоряет, затем замедляет"],"correct": 3,"why": "Интрамедуллярный (внутрикостный) остеосинтез стабилен и сохраняет кровоснабжение по оси — он ускоряет заживление и позволяет рано нагружать конечность.","not": {"1": "Не «не изменяет»: по сравнению с гипсом сроки сокращаются.","2": "Не замедляет.","4": "Динамика не двузначная: в целом ускоряет."}},{"id": "s2-24","set": "s2","n": 24,"q": "ПРИ ПЕРЕЛОМЕ ПЛЕЧА ИММОБИЛИЗИРУЮТ СУСТАВЫ","opts": ["один","два","три","четыре"],"correct": 3,"why": "При переломе плеча иммобилизуют три сустава: плечевой, локтевой и лучезапястный (правило — два смежных, а для плеча и бедра — три).","not": {"1": "Один сустав — недостаточно.","2": "Два сустава — правило для предплечья/голени.","4": "Четыре сустава не иммобилизуют."}},{"id": "s2-25","set": "s2","n": 25,"q": "ШИНЫ, ИСПОЛЬЗУЕМЫЕ ДЛЯ ТРАНСПОРТНОЙ ИММОБИЛИЗАЦИИ а) Дитерихса б) Беллера в) Крамера г) ЦИТО Выбрать правильную комбинацию ответов","opts": ["а, в","а, б","б, в","б, г"],"correct": 1,"why": "Транспортные шины — Дитерихса (бедро) и Крамера (лестничная); Беллера — стационарная, ЦИТО — не транспортная шина в этом смысле.","not": {"2": "Шина Беллера не транспортная.","3": "Беллера не транспортная.","4": "ЦИТО в этом перечне не относится к транспортным."}},{"id": "s2-26","set": "s2","n": 26,"q": "ПРИ ПЕРЕЛОМЕ ДИАФИЗА КОСТЕЙ ПРЕДПЛЕЧЬЯ ГИПСОВУЮ ПОВЯЗКУ НАКЛАДЫВАЮТ ОТ","opts": ["пальцев до верхней трети плеча","пястнофаланговых суставов до верхней трети плеча","пястных костей до нижней трети плеча","пальцев до локтевого сустава"],"correct": 2,"why": "При переломе диафиза предплечья гипс накладывают от пястно-фаланговых суставов до верхней трети плеча, захватывая оба смежных сустава.","not": {"1": "От пальцев — слишком дистально: пальцы должны оставаться свободными.","3": "До нижней трети плеча — недостаточно, не захватывает локтевой сустав полностью.","4": "До локтевого сустава — недопустимо мало."}},{"id": "s2-27","set": "s2","n": 27,"q": "ПРИ НАЛОЖЕНИИ АППАРАТА ИЛИЗАРОВА ИСПОЛЬЗУЮТ","opts": ["проведение опорного штифта в костномозговом канале","проведение 3-х пар спиц с фиксацией в гипсовой повязке","проведение 3-х пар спиц с фиксацией в 3-х кольцах, соединенных стержнями с нарезкой","проведение 1-х спицы с фиксацией в скобе и укладкой на шину Беллера"],"correct": 3,"why": "Аппарат Илизарова: несколько пар перекрёстно проведённых спиц фиксируются в кольцах (обычно 3–4), соединённых резьбовыми стержнями-штангами.","not": {"1": "Опорный штифт в канале — это интрамедуллярный остеосинтез.","2": "Спицы в гипсовой повязке — не аппарат Илизарова.","4": "Одна спица в скобе на шине Беллера — это скелетное вытяжение."}},{"id": "s2-28","set": "s2","n": 28,"q": "ДЛЯ СКЕЛЕТНОГО ВЫТЯЖЕНИЯ ПРИ ПЕРЕЛОМАХ ГОЛЕНИ ИСПОЛЬЗУЕТСЯ ГРУЗ МАССОЙ","opts": ["3-4 кг","6-8 кг","10-12 кг","13-15 кг"],"correct": 2,"why": "При переломе голени груз для скелетного вытяжения — 6–8 кг (около 1/14, 7–10 % массы тела).","not": {"1": "3–4 кг — слишком мало.","3": "10–12 кг — слишком много для голени (это ближе к бедру).","4": "13–15 кг — недопустимо много для голени."}},{"id": "s2-29","set": "s2","n": 29,"q": "ПРОФИЛАКТИКА ТРАВМАТИЧЕСКОГО ШОКА НАЧИНАЕТСЯ НА ЭТАПЕ","opts": ["первой помощи","первой медицинской помощи","стационарного лечения","специализированной медицинской помощи"],"correct": 1,"why": "Профилактика шока начинается на этапе первой помощи: обезболивание, остановка кровотечения и иммобилизация на месте происшествия предотвращают развитие шока.","not": {"2": "«Первая медицинская помощь» — следующий уровень; начинается всё же с первой помощи.","3": "В стационаре шок уже лечат, а не профилактируют впервые.","4": "Специализированная помощь — ещё позже."}},{"id": "s2-30","set": "s2","n": 30,"q": "НА ДОГОСПИТАЛЬНОМ ЭТАПЕ ОКАЗАНИЯ ПОМОЩИ ПРОСТЕЙШИМ МЕТОДОМ ИММОБИЛИЗАЦИИ ЯВЛЯЕТСЯ","opts": ["гипсовая повязка","иммобилизация шиной Крамера","аутоиммобилизация","иммобилизация шиной Дитерихса"],"correct": 3,"why": "Простейший метод на догоспитальном этапе — аутоиммобилизация: повреждённую руку фиксируют к туловищу, ногу — к здоровой ноге.","not": {"1": "Гипсовая повязка на догоспитальном этапе не накладывается.","2": "Шина Крамера — стандартная, но не простейшая.","4": "Шина Дитерихса — стандартная, требует навыка."}},{"id": "s2-31","set": "s2","n": 31,"q": "ПРИ ПЕРЕЛОМЕ ЛОДЫЖКИ ГИПСОВУЮ ПОВЯЗКУ НАКЛАДЫВАЮТ ОТ","opts": ["кончиков пальцев до нижней трети бедра","пальцев до верхней трети бедра","кончиков пальцев до паховой складки","плюстнофаланговых суставов до коленного сустава"],"correct": 1,"why": "При переломе лодыжек гипс накладывают от кончиков пальцев до нижней трети бедра (захват голеностопного и коленного суставов).","not": {"2": "До верхней трети бедра — избыточно.","3": "До паховой складки — избыточно.","4": "От плюснефаланговых до коленного — не захватывает пальцы и голеностоп полностью, недостаточно."}},{"id": "s2-32","set": "s2","n": 32,"q": "У ДЕТЕЙ ДО 3-Х ЛЕТ С ПЕРЕЛОМОМ БЕДРА ПРИМЕНЯЕТСЯ","opts": ["компрессионно-дистракционный остеосинтез","скелетное вытяжение","накожное вытяжение по Шаде","экстрамедуллярный остеосинтез"],"correct": 3,"why": "У детей до 3 лет применяют липкопластырное вытяжение по Шаде — щадящий метод без спиц.","not": {"1": "Компрессионно-дистракционный остеосинтез у таких детей не применяют.","2": "Скелетное вытяжение — для более старших.","4": "Экстрамедуллярный остеосинтез у детей до 3 лет не показан."}},{"id": "s2-33","set": "s2","n": 33,"q": "НАИБОЛЕЕ ВЕРОЯТНЫЕ ОСЛОЖНЕНИЯ ИНТРАМЕДУЛЛЯРНОГО ОСТЕОСИНТЕЗА ПРИ ПРОВЕДЕНИИ ШТИФТА","opts": ["жировая эмболия и продольный перелом кости","кровотечение","повреждение магистральных сосудов и нервов","повреждение связок"],"correct": 1,"why": "При введении штифта в костномозговой канал повышается внутрикостное давление: возможны жировая эмболия и продольное растрескивание кости.","not": {"2": "Кровотечение не является типичным осложнением именно этого метода.","3": "Магистральные сосуды и нервы при интрамедуллярном остеосинтезе повреждаются редко.","4": "Связки при этом не страдают."}},{"id": "s2-34","set": "s2","n": 34,"q": "СКЕЛЕТНОЕ ВЫТЯЖЕНИЕ ПРИ ПЕРЕЛОМЕ БЕДРА ОСУЩЕСТВЛЯЮТ С ПОМОЩЬЮ ШИНЫ","opts": ["Дитерихса","Крамера","Беллера","ЦИТО"],"correct": 3,"why": "Скелетное вытяжение при переломе бедра проводят на шине Беллера (в сочетании с отведением по Гориневской).","not": {"1": "Шина Дитерихса — транспортная.","2": "Шина Крамера — транспортная/для голени.","4": "Шина ЦИТО — не для этого вытяжения."}},{"id": "s2-35","set": "s2","n": 35,"q": "КОМПРЕССИОННО-ДИСТРАКЦИОННЫЙ ОСТЕОСИНТЕЗ ПОЗВОЛЯЕТ","opts": ["осуществлять постепенную репозицию и длительную фиксацию при функциональной нагрузке конечности","выполнить операцию без обезболивания","осуществить интрамедуллярный остеосинтез","отказаться от стимуляции процессов консолидации"],"correct": 1,"why": "Аппараты внешней фиксации позволяют постепенно репонировать отломки, длительно фиксировать их и при этом нагружать конечность (функциональность).","not": {"2": "Операция всё равно требует обезболивания.","3": "Это внеочаговый, а не интрамедуллярный метод.","4": "Стимуляция консолидации не отменяется — наоборот, компрессия её стимулирует."}},{"id": "s2-36","set": "s2","n": 36,"q": "ЛФК НАЗНАЧАЮТ ПРИ НЕОСЛОЖНЕННЫХ ПЕРЕЛОМАХ","opts": ["со 2-го дня после травмы","после снятия фиксирующих приспособлений","после консолидации перелома","после отмены обезболивающих препаратов"],"correct": 1,"why": "ЛФК при неосложнённых переломах назначают со 2-го дня — ранняя функция является принципом лечения (Беллер).","not": {"2": "После снятия фиксации — это уже поздняя реабилитация.","3": "После консолидации — слишком поздно, разовьётся тугоподвижность.","4": "Обезболивающие не препятствуют ЛФК."}},{"id": "s2-37","set": "s2","n": 37,"q": "ПРИ ЭКСТРАМЕДУЛЛЯРНОМ ОСТЕОСИНТЕЗЕ ФИКСИРУЮЩУЮ КОНСТРУКЦИЮ РАСПОЛАГАЮТ","opts": ["в костномозговом канале","на кости","вне зоны перелома","все перечисленное верно"],"correct": 2,"why": "Экстрамедуллярный (накостный) остеосинтез — фиксация пластиной по поверхности кости.","not": {"1": "В костномозговом канале — интрамедуллярный.","3": "«Вне зоны перелома» — не описывает метод.","4": "«Всё перечисленное» неверно."}},{"id": "s2-38","set": "s2","n": 38,"q": "У пациента, находящегося на скелетном вытяжении, с переломом костей голени, сформировалась первичная костная мозоль. В ДАЛЬНЕЙШЕМ РЕКОМЕНДУЕТСЯ","opts": ["иммобилизация гипсовой повязкой и ходьба без нагрузки на костылях","ходьба с частичной нагрузкой на конечность","иммобилизация гипсовой повязкой и ходьба с полной нагрузкой на конечность","иммобилизация шиной Крамера и ходьба с частичной нагрузкой"],"correct": 1,"why": "После формирования первичной мозоли скелетное вытяжение снимают, накладывают гипс и разрешают ходьбу на костылях без нагрузки — нагрузка допустима позже.","not": {"2": "Частичная нагрузка без гипса — риск повторного смещения.","3": "Полная нагрузка на этом сроке недопустима.","4": "Шина Крамера — не метод иммобилизации на этом этапе."}},{"id": "s2-39","set": "s2","n": 39,"q": "ПОЛНОЕ ОТСУТСТВИЕ ПОДВИЖНОСТИ В СУСТАВЕ ОБОЗНАЧАЕТСЯ ТЕРМИНОМ","opts": ["анкилоз","контрактура","ригидность","тугоподвижность"],"correct": 1,"why": "Полное отсутствие движений в суставе — анкилоз (сращение суставных поверхностей).","not": {"2": "Контрактура — ограничение, а не полное отсутствие движений.","3": "Ригидность — резкое ограничение, но не полное отсутствие.","4": "Тугоподвижность — умеренное ограничение."}},{"id": "s2-40","set": "s2","n": 40,"q": "Вы врач скорой помощи. У пациента при осмотре на месте получения травмы – перелом диафиза бедра. Пульс 110 в 1 мин. АД 90\\60 мм рт. ст. ТРАВМИРОВАННОГОНЕОБХОДИМОТРАНСПОРТИРОВАТЬ В","opts": ["ЦРБ к травматологу (расстояние 25 км)","участковую больницу (расстояние 6 км)","областную больницу в травматологическое отделение (расстояние 70 км)","медпункт ближайшего села (расстояние 1,5км)"],"correct": 1,"why": "При признаках шока пострадавшего везут в ближайшее учреждение, где есть врач-травматолог и возможность противошоковой терапии, — ЦРБ в 25 км.","not": {"2": "В участковой больнице может не быть хирурга/травматолога и условий.","3": "70 км до областной больницы — пострадавший с шоком может не доехать.","4": "Медпункт села не имеет ни врача-травматолога, ни условий."}},{"id": "s2-41","set": "s2","n": 41,"q": "СПИЦА КИРШНЕРА ПРИ НАЛОЖЕНИИ СКЕЛЕТНОГО ВЫТЯЖЕНИЯ ПРОВОДИТСЯ ЧЕРЕЗ КОСТЬ С ПОМОЩЬЮ","opts": ["остеотома","дрели","хирургического молотока","перфоратора"],"correct": 2,"why": "Спицу Киршнера проводят через кость дрелью (медицинской, низкооборотной).","not": {"1": "Остеотом — для рассечения кости.","3": "Молоток применяют при сколачивании, но не для проведения спицы.","4": "Перфоратор — строительный инструмент, не применяется."}},{"id": "s2-42","set": "s2","n": 42,"q": "ПО КОНСТРУКЦИИ ГИПСОВЫЕ ПОВЯЗКИ БЫВАЮТ","opts": ["циркулярные, лангетные","окончатые, мостовидные","створчатые, лонгетно-циркулярные","все перечисленные"],"correct": 4,"why": "По конструкции гипсовые повязки бывают циркулярными, лангетными, окончатыми, мостовидными, створчатыми, лонгетно-циркулярными — верно всё.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s2-43","set": "s2","n": 43,"q": "У пациента после наложения гипсовой повязки усилились боли в конечности, нарос отек мягких тканей и появился цианоз кончиков пальцев. НЕОБХОДИМО","opts": ["назначить седативные","ослабить или заменить повязку","придать конечности возвышенное положение","назначить дополнительные аналгетики"],"correct": 2,"why": "Усиление болей, нарастание отёка и цианоз пальцев под гипсом — признак сдавления: повязку нужно немедленно ослабить или заменить.","not": {"1": "Седативные не устранят сдавление.","3": "Возвышенное положение — вспомогательная мера, но не решение.","4": "Анальгетики лишь замаскируют симптом ишемии."}},{"id": "s2-44","set": "s2","n": 44,"q": "АБСОЛЮТНЫМ ПОКАЗАНИЕМ К ОПЕРАТИВНОМУ ЛЕЧЕНИЮ ПЕРЕЛОМОВ ЯВЛЯЮТСЯ","opts": ["признаки повреждения отломками сосудов, нервов","вколоченный перелом","перелом со смещениемпод углом","все вышеперечисленное"],"correct": 1,"why": "Абсолютное показание — повреждение отломками сосудов и нервов: требуется ревизия и фиксация.","not": {"2": "Вколоченный перелом лечат консервативно.","3": "Угловое смещение устраняют закрытой репозицией.","4": "«Всё вышеперечисленное» неверно."}},{"id": "s2-45","set": "s2","n": 45,"q": "К ОСЛОЖНЕНИЯМ ЗАЖИВЛЕНИЯ ПЕРЕЛОМОВ ОТНОСЯТ","opts": ["тугоподвижность суставов","гипотрофию мышц","замедленную консолидацию","боль и отеки"],"correct": 3,"why": "Замедленная консолидация — осложнение заживления (сращение не наступает в стандартный срок).","not": {"1": "Тугоподвижность суставов — остаточное явление.","2": "Гипотрофия мышц — остаточное явление.","4": "Боль и отёки — остаточные явления."}},{"id": "s2-46","set": "s2","n": 46,"q": "УСЛОВИЯ, НЕОБХОДИМЫЕ ДЛЯ ЭФФЕКТИВНОЙ РЕПОЗИЦИИ КОСТНЫХ ОТЛОМКОВ","opts": ["достаточное обезболивание","отсутствие интерпозиции мягких тканей","вытяжение дистального отломка по оси центрального","все вышеперечисленные"],"correct": 4,"why": "Для эффективной репозиции нужны все условия: достаточное обезболивание (расслабление мышц), отсутствие интерпозиции и вытяжение дистального отломка по оси центрального.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}},{"id": "s2-47","set": "s2","n": 47,"q": "НОЖНОЙ КОНЕЦ КРОВАТИ ПРИ НАЛОЖЕНИИ СКЕЛЕТНОГО ВЫТЯЖЕНИЯ ПРИПОДНИМАЮТ С ЦЕЛЬЮ","opts": ["обеспечивания противотяги","уменьшения притока крови к поврежденной конечности","уменьшения отека поврежденной конечности","создания удобства при наложении конструкции"],"correct": 1,"why": "Ножной конец кровати приподнимают, чтобы тело смещалось в противоположную сторону и создавалась противотяга грузу.","not": {"2": "Приток крови к конечности это не уменьшает.","3": "Отёк уменьшают возвышенным положением конечности, а не наклоном кровати.","4": "Удобство — не цель."}},{"id": "s2-48","set": "s2","n": 48,"q": "ЭКСТРАМЕДУЛЛЯРНЫЙ ОСТЕОСИНТЕЗ ПОКАЗАН ПРИ","opts": ["переломе луча в типичном месте","вколоченном переломе большеберцовой кости","поперечном переломе диафиза бедра","эпифизарном переломе"],"correct": 3,"why": "Экстрамедуллярный (накостный) остеосинтез пластиной показан при поперечных переломах диафиза бедра — линия излома позволяет плотно сжать отломки.","not": {"1": "Перелом луча в типичном месте лечат гипсом.","2": "Вколоченный перелом большеберцовой кости консервативен.","4": "Эпифизарные переломы требуют других методов (часто ЧКД/эндопротезирование)."}},{"id": "s2-49","set": "s2","n": 49,"q": "ДЛЯ БЛОКАДЫ ОБЛАСТИ ПЕРЕЛОМА ПРИМЕНЯЮТ РАСТВОР НОВОКАИНА","opts": ["0,25%","0,5%","1-2%","10%"],"correct": 3,"why": "В гематому вводят 1–2 % раствор новокаина (после инфильтрации тканей 0,25 % раствором).","not": {"1": "0,25 % — для послойной инфильтрации по ходу иглы.","2": "0,5 % — промежуточная концентрация, для блокады гематомы слабо.","4": "10 % раствор новокаина не применяется."}},{"id": "s2-50","set": "s2","n": 50,"q": "ОРИЕНТИРОВОЧНАЯ ВЕЛИЧИНА ГРУЗА ДЛЯ СКЕЛЕТНОГО ВЫТЯЖЕНИЯ ПРИ ПЕРЕЛОМЕ БЕДРА СОСТАВЛЯЕТ ОТ МАССЫ ТЕЛА","opts": ["10%","20 %","15%","25%"],"correct": 3,"why": "Груз при переломе бедра ≈ 1/7 (15 %) массы тела; для голени — 1/14 (7–10 %).","not": {"1": "10 % — маловато для бедра.","2": "20 % — чрезмерно.","4": "25 % — чрезмерно, риск повреждения тканей."}},{"id": "s2-51","set": "s2","n": 51,"q": "ДЛЯ ЧРЕЗКОСТНОГО ОСТЕОСИНТЕЗА ИСПОЛЬЗУЮТ","opts": ["штифты","шурупы","пластины","любые металлоконструкции"],"correct": 2,"why": "Чрескостный остеосинтез выполняют шурупами (винтами, болтами, спицами), проведёнными через кость.","not": {"1": "Штифты — интрамедуллярный остеосинтез.","3": "Пластины — накостный (экстрамедуллярный).","4": "Формулировка «любые металлоконструкции» слишком общая и неверна по существу."}},{"id": "s2-52","set": "s2","n": 52,"q": "ПРИ ИСПОЛЬЗОВАНИИ ШИНЫ ДИТЕРИХСА В ПЕРВУЮ ОЧЕРЕДЬ НАКЛАДЫВАЮТ","opts": ["наружную часть шины","внутреннюю часть шины","подошву","очередность наложения частей шины не имеет значения"],"correct": 3,"why": "Наложение шины Дитерихса начинают с подошвенной части, не снимая обуви; затем через её «ушки» проводят боковые детали.","not": {"1": "Наружная часть — второй этап.","2": "Внутренняя часть — тоже после подошвы.","4": "Очерёдность имеет значение."}},{"id": "s2-53","set": "s2","n": 53,"q": "НА МЕСТЕ ПРОИШЕСТВИЯ ОБЕЗБОЛИВАНИЕ ПРИ ПОЛУЧЕНИИ ПЕРЕЛОМА ОСУЩЕСТВЛЯЕТСЯ","opts": ["новокаиновой блокадой места перелома","внутримышечным введением аналгетиков","проводниковой анестезией","любым вышеуказанным способом"],"correct": 2,"why": "На месте происшествия местную анестезию не применяют (невозможно обеспечить асептику) — обезболивают внутримышечными анальгетиками.","not": {"1": "Блокада места перелома — только в стационаре.","3": "Проводниковая анестезия — метод стационара.","4": "«Любым способом» неверно — именно местная анестезия на этом этапе недопустима."}},{"id": "s2-54","set": "s2","n": 54,"q": "ЗАМЕДЛЕННАЯ КОНСОЛИДАЦИЯ ПРИ ЛЕЧЕНИИ ПЕРЕЛОМОВ РАЗВИВАЕТСЯ ВСЛЕДСТВИЕ ПРИЧИНЫ","opts": ["общего характера (старческий возраст, хронические интоксикации, заболевания, нарушающие обмен веществ)","местного характера (неправильная репозиция отломков, недостаточная иммобилизация)","местного характера (интерпозиция мягких тканей между костными отломками)","верными являются 2 и 3 утверждения"],"correct": 1,"why": "По лекции в основе замедленной консолидации лежат причины общего характера — старческий возраст, интоксикации, заболевания, нарушающие обмен веществ, анемия, гипопротеинемия.","not": {"2": "Неправильная репозиция и недостаточная иммобилизация ведут скорее к неправильному сращению и ложному суставу.","3": "Интерпозиция мягких тканей — главная причина именно ложного сустава.","4": "Утверждения 2 и 3 не являются главной причиной замедленной консолидации."}},{"id": "s2-55","set": "s2","n": 55,"q": "ФОРМИРОВАНИЕ ЛОЖНОГО СУСТАВА ПРИ ЛЕЧЕНИИ ПЕРЕЛОМОВ ПРОИСХОДИТ ВСЛЕДСТВИЕ","opts": ["неправильной репозиции костных отломков","недостаточной иммобилизации","интерпозиции мягких тканей между костными отломками","верны все утверждения"],"correct": 4,"why": "Ложный сустав формируется в результате сочетания причин: неправильная репозиция, недостаточная иммобилизация и интерпозиция мягких тканей — верны все утверждения.","not": {"1": "Ответ неполный.","2": "Ответ неполный.","3": "Ответ неполный."}}];</script>
+<script>/* ============================================================
+   Переломы костей — логика сайта
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var LS_DONE = 'perelomy.done.v1';
+  var LS_STATS = 'perelomy.stats.v1';
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* ---------------- вкладки ---------------- */
+  function goView(name) {
+    $$('.view').forEach(function (v) { v.classList.toggle('is-active', v.id === 'view-' + name); });
+    $$('.tab').forEach(function (t) { t.classList.toggle('is-active', t.dataset.view === name); });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (name === 'trainer') {
+      if (!T.state.order.length) Trainer.setup();
+    }
+  }
+  $$('.tab').forEach(function (t) { t.addEventListener('click', function () { goView(t.dataset.view); }); });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-goto]'); if (!b) return;
+    goView(b.dataset.goto);
+  });
+
+  /* ---------------- теория: навигация и прогресс ---------------- */
+  var done = {};
+  try { done = JSON.parse(localStorage.getItem(LS_DONE) || '{}') || {}; } catch (e) { done = {}; }
+
+  function saveDone() { try { localStorage.setItem(LS_DONE, JSON.stringify(done)); } catch (e) {} }
+
+  function buildSide() {
+    var nav = $('#sideNav'); if (!nav) return;
+    nav.innerHTML = '';
+    $$('.topic').forEach(function (sec) {
+      var a = document.createElement('a');
+      a.href = '#' + sec.id;
+      a.dataset.target = sec.id;
+      a.innerHTML = '<span class="n">' + sec.dataset.num + '</span><span>' + (sec.dataset.short || sec.dataset.title) + '</span>';
+      if (done[sec.id]) a.classList.add('done');
+      nav.appendChild(a);
+    });
+    refreshProgress();
+  }
+
+  function refreshProgress() {
+    var list = $$('.topic'), n = 0;
+    list.forEach(function (s) { if (done[s.id]) n++; });
+    var bar = $('#sideProgress > i');
+    if (bar) bar.style.width = (list.length ? Math.round(n / list.length * 100) : 0) + '%';
+    var label = $('#sideProgressLabel');
+    if (label) label.textContent = n + ' из ' + list.length;
+    $$('#sideNav a').forEach(function (a) { a.classList.toggle('done', !!done[a.dataset.target]); });
+  }
+
+  function addDoneButtons() {
+    $$('.topic').forEach(function (sec) {
+      var head = $('.topic__head', sec); if (!head) return;
+      var btn = document.createElement('button');
+      btn.className = 'btn btn--sm';
+      btn.type = 'button';
+      btn.dataset.done = sec.id;
+      btn.style.marginLeft = 'auto';
+      btn.style.whiteSpace = 'nowrap';
+      btn.textContent = done[sec.id] ? '✓ Изучено' : 'Отметить изученным';
+      head.appendChild(btn);
+    });
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-done]'); if (!b) return;
+      var id = b.dataset.done;
+      if (done[id]) { delete done[id]; b.textContent = 'Отметить изученным'; }
+      else { done[id] = 1; b.textContent = '✓ Изучено'; }
+      saveDone(); refreshProgress();
+    });
+  }
+
+  // scrollspy
+  function scrollSpy() {
+    var links = $$('#sideNav a');
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          links.forEach(function (l) { l.classList.toggle('is-active', l.dataset.target === en.target.id); });
+        }
+      });
+    }, { rootMargin: '-84px 0px -70% 0px', threshold: 0 });
+    $$('.topic').forEach(function (s) { obs.observe(s); });
+  }
+
+  // «свернуть все» в сайдбаре
+  var collapseBtn = $('#collapseAll');
+  if (collapseBtn) collapseBtn.addEventListener('click', function () {
+    var any = $$('.acc-item.is-open').length || $$('details.acc[open]').length;
+    $$('.acc-item').forEach(function (it) { it.classList.toggle('is-open', !any); });
+    $$('details.acc').forEach(function (d) { d.open = !any; });
+    collapseBtn.textContent = any ? 'Раскрыть всё' : 'Свернуть всё';
+  });
+
+  /* ---------------- теория: интерактив ---------------- */
+  // чипсы классификации
+  $$('[data-chips]').forEach(function (box) {
+    var out = $('#chipOut2');
+    var tpl = $('#chipData2');
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('.chip'); if (!b) return;
+      $$('.chip', box).forEach(function (c) { c.classList.toggle('is-active', c === b); });
+      var scope = tpl.content || tpl;
+      var frag = scope.querySelector('[data-k="' + b.dataset.k + '"]');
+      if (frag && out) out.innerHTML = '<p>' + frag.innerHTML + '</p>';
+    });
+  });
+
+  // слои мозоли
+  var LAYERS = {
+    peri: '<b>Периостальный слой</b> — «муфта» из надкостницы вокруг перелома, самая мощная часть мозоли: периост даёт основную массу регенерата.',
+    endo: '<b>Эндостальный слой</b> — формируется со стороны костномозгового канала и эндоста, «изнутри» кости.',
+    inter: '<b>Интермедиарный слой</b> — заполняет щель непосредственно между отломками; именно он обеспечивает первичное сращение при точной репозиции.',
+    para: '<b>Параоссальный слой</b> — образуется в прилежащих мягких тканях, вне надкостницы; выражен при вторичном заживлении.'
+  };
+  $$('[data-layers]').forEach(function (box) {
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('.layer-btn'); if (!b) return;
+      $$('.layer-btn', box).forEach(function (x) { x.classList.toggle('is-active', x === b); });
+      var out = $('#layerOut'); if (out) out.innerHTML = LAYERS[b.dataset.l] || '';
+    });
+  });
+
+  // таймлайн
+  $$('[data-timeline]').forEach(function (box) {
+    var out = $('#tlOut');
+    function show(el) {
+      $$('.tl-item', box).forEach(function (i) { i.classList.toggle('is-active', i === el); });
+      if (out) out.innerHTML = '<b>' + el.dataset.title + '</b> · ' + el.dataset.when + '<br>' + el.dataset.what;
+    }
+    $$('.tl-item', box).forEach(function (el) {
+      el.addEventListener('mouseenter', function () { show(el); });
+      el.addEventListener('click', function () { show(el); });
+    });
+    var first = $('.tl-item', box); if (first) show(first);
+  });
+
+  // аккордеоны
+  document.addEventListener('click', function (e) {
+    var h = e.target.closest('.acc-item__head'); if (!h) return;
+    h.parentElement.classList.toggle('is-open');
+  });
+
+  // флип-карточки
+  $$('[data-flip] .flip').forEach(function (card) {
+    function toggle() { card.classList.toggle('is-flipped'); }
+    card.addEventListener('click', toggle);
+    card.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+  });
+
+  // калькулятор Альговера
+  var cp = $('#calcPulse'), cs = $('#calcSbp'), co = $('#calcOut');
+  function algover() {
+    if (!cp || !cs || !co) return;
+    var p = parseFloat(cp.value) || 0, s = parseFloat(cs.value) || 0;
+    if (!p || !s) { return; }
+    var i = p / s;
+    var txt, color;
+    if (i < 0.7) { txt = 'Норма или кровопотеря до 10 % ОЦК'; color = '#15803d'; }
+    else if (i < 1.0) { txt = 'Кровопотеря около 20 % ОЦК — шок I–II степени'; color = '#b45309'; }
+    else if (i < 1.5) { txt = 'Кровопотеря 30–40 % ОЦК — тяжёлый шок'; color = '#c2410c'; }
+    else { txt = 'Кровопотеря более 40 % ОЦК — критическое состояние'; color = '#b91c1c'; }
+    $('.calc__num', co).textContent = i.toFixed(2).replace('.', ',');
+    $('.calc__num', co).style.color = color;
+    $('.calc__txt', co).textContent = txt;
+    co.style.background = 'rgba(0,0,0,.03)';
+  }
+  if (cp) { cp.addEventListener('input', algover); cs.addEventListener('input', algover); algover(); }
+
+  /* ---------------- тренажёр ---------------- */
+  var Q = window.QUESTIONS || [];
+  var T = {
+    state: { mode: 'learn', set: 'all', shuffle: false, order: [], idx: 0, picked: {}, revealed: {} },
+    el: {}
+  };
+  var Trainer = {
+    setup: function () {
+      T.state.order = [];
+      $('#quizScreen').style.display = 'none';
+      $('#resultScreen').style.display = 'none';
+      $('#setupScreen').style.display = '';
+    },
+    start: function (opts) {
+      opts = opts || {};
+      var pool = Q.filter(function (q) { return T.state.set === 'all' || q.set === T.state.set; });
+      if (opts.onlyWrong && opts.ids && opts.ids.length) {
+        pool = opts.ids.map(function (id) { return Q.filter(function (q) { return q.id === id; })[0]; }).filter(Boolean);
+      }
+      var order = pool.slice();
+      if (T.state.shuffle) order.sort(function () { return Math.random() - 0.5; });
+      T.state.order = order;
+      T.state.idx = 0;
+      T.state.picked = {};
+      T.state.revealed = {};
+      $('#setupScreen').style.display = 'none';
+      $('#resultScreen').style.display = 'none';
+      $('#quizScreen').style.display = '';
+      Trainer.render();
+    },
+    current: function () { return T.state.order[T.state.idx]; },
+    render: function () {
+      var st = T.state, q = Trainer.current();
+      if (!q) { return Trainer.finish(); }
+      var learn = st.mode === 'learn';
+
+      // верхняя панель
+      var total = st.order.length, pos = st.idx + 1;
+      $('#qProgress > i').style.width = (pos / total * 100) + '%';
+      $('#qCount').textContent = pos + ' / ' + total;
+      var answered = Object.keys(st.picked).length;
+      var right = Object.keys(st.picked).filter(function (k) {
+        var qq = Q.filter(function (x) { return x.id === k; })[0];
+        return qq && st.picked[k] === qq.correct;
+      }).length;
+      $('#qRight').textContent = right;
+      $('#qWrong').textContent = Math.max(0, answered - right);
+
+      // карточка
+      $('#qSet').textContent = q.set === 's1' ? 'Набор 1 · диагностика' : 'Набор 2 · лечение';
+      $('#qSet').className = 'tag ' + (q.set === 's1' ? '' : 'tag--teal');
+      $('#qNum').textContent = 'Вопрос ' + q.n;
+      $('#qText').textContent = q.q;
+
+      var opts = $('#qOpts');
+      opts.innerHTML = '';
+      q.opts.forEach(function (text, i) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'opt';
+        b.dataset.i = i + 1;
+        b.innerHTML = '<span class="opt__k">' + (i + 1) + '</span><span class="opt__t"></span><span class="opt__mark">✓</span>';
+        $('.opt__t', b).textContent = text;
+        var picked = st.picked[q.id];
+        if (learn) {
+          // показываем правильный сразу
+          if (i + 1 === q.correct) b.classList.add('is-correct');
+          if (picked && i + 1 === picked && picked !== q.correct) { b.classList.add('is-wrong'); $('.opt__mark', b).textContent = '✕'; }
+          b.addEventListener('click', function () { Trainer.pick(i + 1, true); });
+        } else {
+          if (picked) {
+            b.disabled = true;
+            if (i + 1 === q.correct) b.classList.add('is-correct');
+            if (i + 1 === picked && picked !== q.correct) { b.classList.add('is-wrong'); $('.opt__mark', b).textContent = '✕'; }
+          } else {
+            b.addEventListener('click', function () { Trainer.pick(i + 1, false); });
+          }
+        }
+        opts.appendChild(b);
+      });
+
+      Trainer.feedback(q, st.picked[q.id], learn);
+      // навигация
+      $('#prevBtn').disabled = st.idx === 0;
+      $('#nextBtn').textContent = st.idx === st.order.length - 1 ? 'Показать результат' : 'Далее →';
+      // список номеров
+      var list = $('#qList'); list.innerHTML = '';
+      st.order.forEach(function (qq, i) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'qnum'; b.textContent = qq.n;
+        b.title = qq.q.slice(0, 70) + '…';
+        if (i === st.idx) b.classList.add('is-cur');
+        if (st.picked[qq.id]) b.classList.add(st.picked[qq.id] === qq.correct ? 'is-ok' : 'is-bad');
+        b.addEventListener('click', function () { st.idx = i; Trainer.render(); window.scrollTo({ top: 120, behavior: 'smooth' }); });
+        list.appendChild(b);
+      });
+    },
+    pick: function (n, learn) {
+      var st = T.state, q = Trainer.current();
+      if (!learn && st.picked[q.id]) return;
+      st.picked[q.id] = n;
+      if (learn) { Trainer.render(); return; }
+      Trainer.render();
+      // авто-переход отключён: пользователь сам читает разбор
+    },
+    feedback: function (q, picked, learn) {
+      var fb = $('#qFeedback');
+      var correctText = q.opts[q.correct - 1];
+      var html = '';
+      if (learn) {
+        html += '<div class="fb fb--ok is-shown">';
+        html += '<div class="fb__title">Эталонный ответ: ' + q.correct + ') ' + escapeHtml(correctText) + '</div>';
+        html += '<div class="fb__why"><span class="k">Почему это верно</span>' + escapeHtml(q.why) + '</div>';
+        if (picked && picked !== q.correct) {
+          html += '<div class="fb__row" style="margin-top:10px"><b>Ваш вариант ' + picked + ') ' + escapeHtml(q.opts[picked - 1]) + '</b> — неверен. ' + escapeHtml(noteFor(q, picked)) + '</div>';
+        } else if (picked && picked === q.correct) {
+          html += '<div class="fb__row" style="margin-top:10px"><b>Верно!</b> Вы выбрали правильный вариант.</div>';
+        }
+        html += '</div>';
+        fb.innerHTML = html;
+        return;
+      }
+      if (!picked) { fb.innerHTML = ''; return; }
+      if (picked === q.correct) {
+        html += '<div class="fb fb--ok is-shown">';
+        html += '<div class="fb__title">✓ Верно — это правильный ответ</div>';
+        html += '<div class="fb__why"><span class="k">Почему это верно</span>' + escapeHtml(q.why) + '</div>';
+        html += '</div>';
+      } else {
+        html += '<div class="fb fb--bad is-shown">';
+        html += '<div class="fb__title">✕ Неверно</div>';
+        html += '<div class="fb__row"><b>Почему ваш вариант (' + picked + ') неверен:</b> ' + escapeHtml(noteFor(q, picked)) + '</div>';
+        html += '<div class="fb__why"><span class="k">Правильный ответ: ' + q.correct + ') ' + escapeHtml(correctText) + '</span>' + escapeHtml(q.why) + '</div>';
+        html += '</div>';
+      }
+      fb.innerHTML = html;
+    },
+    next: function () {
+      var st = T.state;
+      if (st.idx < st.order.length - 1) { st.idx++; Trainer.render(); window.scrollTo({ top: 120, behavior: 'smooth' }); }
+      else Trainer.finish();
+    },
+    prev: function () {
+      if (T.state.idx > 0) { T.state.idx--; Trainer.render(); window.scrollTo({ top: 120, behavior: 'smooth' }); }
+    },
+    finish: function () {
+      var st = T.state;
+      var total = st.order.length;
+      var answeredIds = Object.keys(st.picked);
+      var rightIds = answeredIds.filter(function (id) {
+        var q = Q.filter(function (x) { return x.id === id; })[0];
+        return q && st.picked[id] === q.correct;
+      });
+      var learned = st.mode === 'learn';
+      var pct = total ? Math.round(rightIds.length / total * 100) : 0;
+
+      $('#quizScreen').style.display = 'none';
+      $('#setupScreen').style.display = 'none';
+      $('#resultScreen').style.display = '';
+      $('#resScore').innerHTML = (learned ? total : rightIds.length) + '<span> / ' + total + '</span>';
+      var answeredTxt = learned ? ('Просмотрено вопросов: ' + total + '.')
+        : ('Отвечено ' + answeredIds.length + ' из ' + total + ', верно ' + pct + ' %.');
+      $('#resCap').innerHTML = answeredTxt + '<br>' + (learned
+        ? 'Режим заучивания — эталоны ответов были видны сразу. Для проверки знаний переключитесь в «Самопроверку».'
+        : (pct >= 90 ? 'Отличный результат — тема закрыта!' : pct >= 70 ? 'Хорошо, но есть над чем поработать.' : 'Стоит вернуться к теории и повторить разбор.'));
+      $('#resTotal').textContent = total;
+      $('#resRight').textContent = learned ? '—' : rightIds.length;
+      $('#resWrong').textContent = learned ? '—' : (answeredIds.length - rightIds.length);
+
+      var wrongIds = answeredIds.filter(function (id) { return rightIds.indexOf(id) === -1; });
+      var bWrong = $('#againWrong');
+      bWrong.style.display = (!learned && wrongIds.length) ? '' : 'none';
+      bWrong.onclick = function () { Trainer.start({ onlyWrong: true, ids: wrongIds }); };
+
+      try {
+        var stats = JSON.parse(localStorage.getItem(LS_STATS) || '[]');
+        stats.push({ d: Date.now(), mode: st.mode, set: st.set, total: total, right: rightIds.length });
+        localStorage.setItem(LS_STATS, JSON.stringify(stats.slice(-40)));
+      } catch (e) {}
+    }
+  };
+
+  function noteFor(q, n) {
+    var custom = q.not && q.not[n];
+    if (custom) return custom;
+    return 'вариант «' + q.opts[n - 1] + '» не соответствует содержанию лекции по этому вопросу. Верный ответ — ' + q.correct + ') ' + q.opts[q.correct - 1] + '.';
+  }
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+
+  /* ---------------- обработчики настроек тренажёра ---------------- */
+  $$('.mode').forEach(function (m) {
+    m.addEventListener('click', function () {
+      $$('.mode').forEach(function (x) { x.classList.toggle('is-active', x === m); });
+      T.state.mode = m.dataset.mode;
+    });
+  });
+  $$('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $$('[data-set]').forEach(function (x) { x.classList.toggle('is-active', x === b); });
+      T.state.set = b.dataset.set;
+      var cnt = Q.filter(function (q) { return T.state.set === 'all' || q.set === T.state.set; }).length;
+      $('#poolInfo').textContent = 'Вопросов в наборе: ' + cnt;
+    });
+  });
+  var sh = $('#shuffleToggle');
+  if (sh) sh.addEventListener('change', function () { T.state.shuffle = sh.checked; });
+
+  var startBtn = $('#startBtn');
+  if (startBtn) startBtn.addEventListener('click', function () { Trainer.start(); });
+  var prevBtn = $('#prevBtn'), nextBtn = $('#nextBtn');
+  if (prevBtn) prevBtn.addEventListener('click', Trainer.prev);
+  if (nextBtn) nextBtn.addEventListener('click', Trainer.next);
+  var quit = $('#quitBtn');
+  if (quit) quit.addEventListener('click', function () { Trainer.setup(); });
+  var restart = $('#restartBtn');
+  if (restart) restart.addEventListener('click', function () { Trainer.start(); });
+  var toSetup = $('#toSetupBtn');
+  if (toSetup) toSetup.addEventListener('click', function () { Trainer.setup(); });
+
+  // клавиатура
+  document.addEventListener('keydown', function (e) {
+    if (!$('#view-trainer').classList.contains('is-active')) return;
+    if ($('#quizScreen').style.display === 'none') return;
+    if (e.key >= '1' && e.key <= '4') {
+      var btn = $$('#qOpts .opt')[parseInt(e.key, 10) - 1];
+      if (btn && !btn.disabled) btn.click();
+    } else if (e.key === 'ArrowRight') { Trainer.next(); }
+    else if (e.key === 'ArrowLeft') { Trainer.prev(); }
+  });
+
+  /* ---------------- старт ---------------- */
+  buildSide();
+  addDoneButtons();
+  scrollSpy();
+  var poolInfo = $('#poolInfo');
+  if (poolInfo) poolInfo.textContent = 'Вопросов в наборе: ' + Q.length;
+})();
+</script>
+</body>
+</html>
